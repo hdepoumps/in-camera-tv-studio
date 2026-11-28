@@ -1,4 +1,35 @@
-# Virtual studio
+# In-camera TV studio
+
+**LED-wall virtual production, scaled down to a living-room TV and a pocket camera.** A 75" TV shows a 3D backdrop
+rendered from the camera's exact viewpoint, and the area above the TV is filled live with the rest of the same set.
+No green screen, no keying, made for vertical (9:16) short videos.
+
+<table>
+  <tr>
+    <td align="center" width="28%"><img src="scenes/fanfa-arena-balcony/preview.png" alt="Camera view of the arena balcony backdrop, 9:16"></td>
+    <td align="center" width="28%"><img src="scenes/cartes-hemicycle-gallery/preview.png" alt="Camera view of the hemicycle gallery backdrop, 9:16"></td>
+    <td align="center"><img src="scenes/fanfa-arena-balcony/tv_preview.png" alt="TV image of the arena balcony backdrop, 16:9"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Camera view, festival set</sub></td>
+    <td align="center"><sub>Camera view, civic set</sub></td>
+    <td align="center"><sub>What the TV shows (festival set)</sub></td>
+  </tr>
+</table>
+
+**Highlights**
+
+- **Automatic calibration through the camera**: patterns shown on the TV are filmed and measured for geometry, colour
+  (3D LUT), blur and grain, so the junction between the filmed TV and the rendered extension disappears.
+- **Animated 3D sets**: Blender scenes rendered as seamless loops; the compositor matches every camera frame with the
+  loop frame that was on screen.
+- **The TV as a light source**: its light on the presenter is measured so the backdrop lighting follows the room.
+- **Tested without hardware**: a simulated studio, independent from the estimators, validates the whole pipeline end
+  to end.
+- **Full stack**: Python (OpenCV, colour-science, FastAPI), a laptop relay, and TypeScript web pages (React, three.js)
+  with a French / English interface.
+
+## Overview
 
 In-camera virtual production on a consumer TV, for vertical (9:16) short videos.
 
@@ -26,6 +57,7 @@ The first two use cases are a festival app (Fanfa, south-west France) and a neut
 
 ## Contents
 
+- [Overview](#overview)
 - [How it works](#how-it-works)
 - [Reference hardware and other hardware](#reference-hardware-and-other-hardware)
 - [Install](#install)
