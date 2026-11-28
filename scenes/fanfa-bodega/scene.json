@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "id": "fanfa-bodega",
+  "name": "Bodega",
+  "brand": "fanfa",
+  "description": "A feria bodega: lime-washed walls, a low ceiling with light beams, red scarves and golden lanterns.",
+  "translations": {
+    "fr": {
+      "name": "Bodega",
+      "description": "Bodega de feria : murs blanchis à la chaux, plafond bas à poutres claires, foulards rouges, lanternes dorées."
+    }
+  },
+  "palette": {
+    "cream": "#fcf3dc",
+    "gold": "#efc457",
+    "red": "#e8433f",
+    "basque_red_light": "#c84446",
+    "white": "#ffffff",
+    "lime_wash": "#eee6d8",
+    "wood": "#d8b98c",
+    "terracotta_tiles": "#dcae8c",
+    "light_red": "#ee6a5f"
+  },
+  "background": {"type": "color", "top": "#eee6d8"},
+  "lights": [
+    {"type": "hemisphere", "color": "#fff3e0", "intensity": 1.8, "ground_color": "#f0e2c8"},
+    {"type": "directional", "color": "#ffe3bd", "intensity": 1.4, "direction": [0.499, -0.499, -0.709]}
+  ],
+  "key_light": {
+    "direction": [-0.499, 0.499, 0.709],
+    "color_temperature_k": 3400,
+    "description": "Warm light from the lanterns and a door to the street on the left: ring light on the left, about 35 degrees."
+  },
+  "objects": [
+    {
+      "id": "wall-back",
+      "type": "box",
+      "name": "lime-washed wall",
+      "position": [0.0, 0.178, -2.65],
+      "size": [6.0, 2.35, 0.1],
+      "material": {"color": "#eee6d8"}
+    },
+    {
+      "id": "wall-l",
+      "type": "box",
+      "position": [-2.3, 0.178, -1.3],
+      "size": [0.1, 2.35, 2.6],
+      "material": {"color": "#eee6d8"}
+    },
+    {
+      "id": "wall-r",
+      "type": "box",
+      "position": [2.3, 0.178, -1.3],
+      "size": [0.1, 2.35, 2.6],
+      "material": {"color": "#eee6d8"}
+    },
+    {
+      "id": "ceiling",
+      "type": "box",
+      "position": [0.0, 1.403, -1.3],
+      "size": [4.7, 0.1, 2.6],
+      "material": {"color": "#efe7d8"}
+    },
+    {
+      "id": "floor",
+      "type": "plane",
+      "name": "terracotta tiles",
+      "position": [0.0, -0.997, -1.3],
+      "size": [4.6, 2.6],
+      "rotation_deg": [-90.0, 0.0, 0.0],
+      "material": {"color": "#dcae8c"}
+    },
+    {
+      "id": "beam-0",
+      "type": "box",
+      "position": [-1.35, 1.273, -1.3],
+      "size": [0.16, 0.16, 2.6],
+      "material": {"color": "#d8b98c"}
+    },
+    {
+      "id": "beam-1",
+      "type": "box",
+      "position": [-0.45, 1.273, -1.3],
+      "size": [0.16, 0.16, 2.6],
+      "material": {"color": "#d8b98c"}
+    },
+    {
+      "id": "beam-2",
+      "type": "box",
+      "position": [0.45, 1.273, -1.3],
+      "size": [0.16, 0.16, 2.6],
+      "material": {"color": "#d8b98c"}
+    },
+    {
+      "id": "beam-3",
+      "type": "box",
+      "position": [1.35, 1.273, -1.3],
+      "size": [0.16, 0.16, 2.6],
+      "material": {"color": "#d8b98c"}
+    },
+    {
+      "id": "beam-main",
+      "type": "box",
+      "name": "main beam",
+      "position": [0.0, 1.143, -1.35],
+      "size": [4.6, 0.26, 0.24],
+      "material": {"color": "#d8b98c"}
+    },
+    {
+      "id": "arch-surround",
+      "type": "box",
+      "position": [0.0, 0.003, -2.6],
+      "size": [1.2, 2.0, 0.04],
+      "material": {"color": "#eadfcb"}
+    },
+    {
+      "id": "arch-surround-arc",
+      "type": "cylinder",
+      "position": [0.0, 1.003, -2.6],
+      "radius": 0.6,
+      "height": 0.04,
+      "rotation_deg": [90.0, 0.0, 0.0],
+      "material": {"color": "#eadfcb"}
+    },
+    {
+      "id": "arch-opening",
+      "type": "box",
+      "position": [0.0, 0.003, -2.575],
+      "size": [1.0, 2.0, 0.01],
+      "material": {"color": "#fdf3df", "lit": false}
+    },
+    {
+      "id": "arch-opening-arc",
+      "type": "cylinder",
+      "position": [0.0, 1.003, -2.575],
+      "radius": 0.5,
+      "height": 0.01,
+      "rotation_deg": [90.0, 0.0, 0.0],
+      "material": {"color": "#fdf3df", "lit": false}
+    },
+    {
+      "id": "counter",
+      "type": "box",
+      "position": [-1.45, -0.477, -2.15],
+      "size": [1.5, 1.04, 0.55],
+      "material": {"color": "#d7b78a"}
+    },
+    {
+      "id": "counter-pan",
+      "type": "box",
+      "position": [-1.45, 0.063, -2.12],
+      "size": [1.6, 0.05, 0.62],
+      "material": {"color": "#efe4cf"}
+    },
+    {
+      "id": "shelf",
+      "type": "box",
+      "position": [-1.45, 0.553, -2.48],
+      "size": [1.4, 0.04, 0.22],
+      "material": {"color": "#d8b98c"}
+    },
+    {
+      "id": "jug-0",
+      "type": "cylinder",
+      "position": [-1.95, 0.683, -2.48],
+      "radius": 0.07,
+      "height": 0.22,
+      "radius_top": 0.05,
+      "material": {"color": "#efe3cb"}
+    },
+    {
+      "id": "jug-1",
+      "type": "cylinder",
+      "position": [-1.5, 0.683, -2.48],
+      "radius": 0.07,
+      "height": 0.22,
+      "radius_top": 0.05,
+      "material": {"color": "#e3b796"}
+    },
+    {
+      "id": "jug-2",
+      "type": "cylinder",
+      "position": [-1.05, 0.683, -2.48],
+      "radius": 0.07,
+      "height": 0.22,
+      "radius_top": 0.05,
+      "material": {"color": "#efe3cb"}
+    },
+    {
+      "id": "rope-l",
+      "type": "cylinder",
+      "position": [-0.85, 1.143, -1.9],
+      "radius": 0.005,
+      "height": 1.0,
+      "rotation_deg": [0.0, 0.0, 90.0],
+      "material": {"color": "#e9dcc2"}
+    },
+    {
+      "id": "scarf-l-0",
+      "type": "plane",
+      "position": [-0.45, 1.023, -1.9],
+      "size": [0.2, 0.24],
+      "rotation_deg": [0.0, 0.0, 45.0],
+      "material": {"color": "#e8433f"}
+    },
+    {
+      "id": "scarf-l-1",
+      "type": "plane",
+      "position": [-0.72, 1.023, -1.9],
+      "size": [0.2, 0.24],
+      "rotation_deg": [0.0, 0.0, 45.0],
+      "material": {"color": "#ee6a5f"}
+    },
+    {
+      "id": "scarf-l-2",
+      "type": "plane",
+      "position": [-0.99, 1.023, -1.9],
+      "size": [0.2, 0.24],
+      "rotation_deg": [0.0, 0.0, 45.0],
+      "material": {"color": "#e8433f"}
+    },
+    {
+      "id": "scarf-l-3",
+      "type": "plane",
+      "position": [-1.26, 1.023, -1.9],
+      "size": [0.2, 0.24],
+      "rotation_deg": [0.0, 0.0, 45.0],
+      "material": {"color": "#ee6a5f"}
+    },
+    {
+      "id": "rope-r",
+      "type": "cylinder",
+      "position": [0.85, 1.143, -1.9],
+      "radius": 0.005,
+      "height": 1.0,
+      "rotation_deg": [0.0, 0.0, 90.0],
+      "material": {"color": "#e9dcc2"}
+    },
+    {
+      "id": "scarf-r-0",
+      "type": "plane",
+      "position": [0.45, 1.023, -1.9],
+      "size": [0.2, 0.24],
+      "rotation_deg": [0.0, 0.0, 45.0],
+      "material": {"color": "#e8433f"}
+    },
+    {
+      "id": "scarf-r-1",
+      "type": "plane",
+      "position": [0.72, 1.023, -1.9],
+      "size": [0.2, 0.24],
+      "rotation_deg": [0.0, 0.0, 45.0],
+      "material": {"color": "#ee6a5f"}
+    },
+    {
+      "id": "scarf-r-2",
+      "type": "plane",
+      "position": [0.99, 1.023, -1.9],
+      "size": [0.2, 0.24],
+      "rotation_deg": [0.0, 0.0, 45.0],
+      "material": {"color": "#e8433f"}
+    },
+    {
+      "id": "scarf-r-3",
+      "type": "plane",
+      "position": [1.26, 1.023, -1.9],
+      "size": [0.2, 0.24],
+      "rotation_deg": [0.0, 0.0, 45.0],
+      "material": {"color": "#ee6a5f"}
+    },
+    {
+      "id": "sign",
+      "type": "text",
+      "position": [1.35, 0.553, -2.59],
+      "text": "Bodega",
+      "letter_height": 0.14,
+      "color": "#e8433f",
+      "font": "Georgia, serif",
+      "weight": 700,
+      "background": "#fbf1dc"
+    },
+    {
+      "id": "lantern-left",
+      "type": "gltf",
+      "name": "left golden lantern",
+      "position": [-0.62, 0.883, -1.6],
+      "src": null,
+      "target_height_m": 0.4,
+      "fallback": [
+        {
+          "id": "lantern-left-body",
+          "type": "cylinder",
+          "position": [0.0, -0.03, 0.0],
+          "radius": 0.08,
+          "height": 0.22,
+          "material": {"color": "#f1cf72", "emissive": "#ffd98a", "emissive_intensity": 0.6}
+        },
+        {
+          "id": "lantern-left-cap",
+          "type": "cylinder",
+          "position": [0.0, 0.13, 0.0],
+          "radius": 0.1,
+          "height": 0.08,
+          "radius_top": 0.02,
+          "material": {"color": "#efc457"}
+        },
+        {
+          "id": "lantern-left-chain",
+          "type": "cylinder",
+          "position": [0.0, 0.3, 0.0],
+          "radius": 0.004,
+          "height": 0.28,
+          "material": {"color": "#d9c08c"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Festive lantern in pierced pale gold metal with amber glass, hanging from a small chain; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "lantern-right",
+      "type": "gltf",
+      "name": "right golden lantern",
+      "position": [0.62, 0.883, -1.6],
+      "src": null,
+      "target_height_m": 0.4,
+      "fallback": [
+        {
+          "id": "lantern-right-body",
+          "type": "cylinder",
+          "position": [0.0, -0.03, 0.0],
+          "radius": 0.08,
+          "height": 0.22,
+          "material": {"color": "#f1cf72", "emissive": "#ffd98a", "emissive_intensity": 0.6}
+        },
+        {
+          "id": "lantern-right-cap",
+          "type": "cylinder",
+          "position": [0.0, 0.13, 0.0],
+          "radius": 0.1,
+          "height": 0.08,
+          "radius_top": 0.02,
+          "material": {"color": "#efc457"}
+        },
+        {
+          "id": "lantern-right-chain",
+          "type": "cylinder",
+          "position": [0.0, 0.3, 0.0],
+          "radius": 0.004,
+          "height": 0.28,
+          "material": {"color": "#d9c08c"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Festive lantern in pierced pale gold metal with amber glass, hanging from a small chain; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "barrel",
+      "type": "gltf",
+      "name": "barrel",
+      "position": [1.55, -0.547, -2.1],
+      "src": null,
+      "target_height_m": 0.9,
+      "fallback": [
+        {
+          "id": "barrel-body",
+          "type": "cylinder",
+          "position": [0.0, 0.0, 0.0],
+          "radius": 0.32,
+          "height": 0.9,
+          "segments": 24,
+          "material": {"color": "#d8b98c"}
+        },
+        {
+          "id": "barrel-ring",
+          "type": "cylinder",
+          "position": [0.0, 0.25, 0.0],
+          "radius": 0.335,
+          "height": 0.05,
+          "material": {"color": "#e2c27c"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Upright light oak barrel with pale gold metal hoops and a brass tap; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    }
+  ],
+  "constraints": {"min_lstar": 35},
+  "notes": [
+    "Low ceiling: the beams recede into the extension (parallax, believable continuation above the TV).",
+    "Bright central arch behind the presenter: a calm, light area for captions.",
+    "Scarves and lanterns on the sides only; the main beam closes the top of the image.",
+    "No dark bottles: cream and light terracotta jugs."
+  ]
+}

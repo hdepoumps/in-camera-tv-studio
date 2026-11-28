@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "id": "fanfa-banda-bandstand",
+  "name": "Banda bandstand",
+  "brand": "fanfa",
+  "description": "A white and gold bandstand under plane trees, a string of lights, golden late-afternoon light.",
+  "translations": {
+    "fr": {
+      "name": "Kiosque de banda",
+      "description": "Kiosque à musique blanc et or sous les platanes, guirlande lumineuse, lumière dorée de fin d'après-midi."
+    }
+  },
+  "palette": {
+    "cream": "#fcf3dc",
+    "gold": "#efc457",
+    "red": "#e8433f",
+    "basque_red_light": "#c84446",
+    "white": "#ffffff",
+    "foliage": "#b8c48e",
+    "trunk": "#d6cbb2",
+    "path_sand": "#e3d4b4",
+    "sky": "#f4d389"
+  },
+  "background": {"type": "gradient", "top": "#f4d389", "bottom": "#fbeed0"},
+  "lights": [
+    {"type": "hemisphere", "color": "#fff2da", "intensity": 1.8, "ground_color": "#ece0c4"},
+    {"type": "directional", "color": "#ffdcae", "intensity": 1.4, "direction": [0.499, -0.499, -0.709]}
+  ],
+  "key_light": {
+    "direction": [-0.499, 0.499, 0.709],
+    "color_temperature_k": 3800,
+    "description": "Low late-afternoon sun from the left: ring light on the left, about 35 degrees."
+  },
+  "objects": [
+    {
+      "id": "floor",
+      "type": "plane",
+      "name": "sandy path",
+      "position": [0.0, -0.997, -12.0],
+      "size": [40.0, 24.0],
+      "rotation_deg": [-90.0, 0.0, 0.0],
+      "material": {"color": "#e3d4b4"}
+    },
+    {
+      "id": "bandstand",
+      "type": "gltf",
+      "name": "bandstand",
+      "position": [2.4, 1.153, -8.0],
+      "src": null,
+      "target_height_m": 4.4,
+      "fallback": [
+        {
+          "id": "bandstand-plinth",
+          "type": "cylinder",
+          "position": [0.0, -1.75, 0.0],
+          "radius": 2.0,
+          "height": 0.8,
+          "segments": 8,
+          "material": {"color": "#f6f1e6"}
+        },
+        {
+          "id": "bandstand-balustrade",
+          "type": "cylinder",
+          "position": [0.0, -1.0, 0.0],
+          "radius": 1.95,
+          "height": 0.7,
+          "segments": 8,
+          "material": {"color": "#fbf8f1"}
+        },
+        {
+          "id": "bandstand-column-0",
+          "type": "cylinder",
+          "position": [0.708, 0.0, 1.709],
+          "radius": 0.06,
+          "height": 2.0,
+          "material": {"color": "#f6f1e6"}
+        },
+        {
+          "id": "bandstand-column-1",
+          "type": "cylinder",
+          "position": [1.709, 0.0, 0.708],
+          "radius": 0.06,
+          "height": 2.0,
+          "material": {"color": "#f6f1e6"}
+        },
+        {
+          "id": "bandstand-column-2",
+          "type": "cylinder",
+          "position": [1.709, 0.0, -0.708],
+          "radius": 0.06,
+          "height": 2.0,
+          "material": {"color": "#f6f1e6"}
+        },
+        {
+          "id": "bandstand-column-3",
+          "type": "cylinder",
+          "position": [0.708, 0.0, -1.709],
+          "radius": 0.06,
+          "height": 2.0,
+          "material": {"color": "#f6f1e6"}
+        },
+        {
+          "id": "bandstand-column-4",
+          "type": "cylinder",
+          "position": [-0.708, 0.0, -1.709],
+          "radius": 0.06,
+          "height": 2.0,
+          "material": {"color": "#f6f1e6"}
+        },
+        {
+          "id": "bandstand-column-5",
+          "type": "cylinder",
+          "position": [-1.709, 0.0, -0.708],
+          "radius": 0.06,
+          "height": 2.0,
+          "material": {"color": "#f6f1e6"}
+        },
+        {
+          "id": "bandstand-column-6",
+          "type": "cylinder",
+          "position": [-1.709, 0.0, 0.708],
+          "radius": 0.06,
+          "height": 2.0,
+          "material": {"color": "#f6f1e6"}
+        },
+        {
+          "id": "bandstand-column-7",
+          "type": "cylinder",
+          "position": [-0.708, 0.0, 1.709],
+          "radius": 0.06,
+          "height": 2.0,
+          "material": {"color": "#f6f1e6"}
+        },
+        {
+          "id": "bandstand-roof",
+          "type": "cylinder",
+          "position": [0.0, 1.6, 0.0],
+          "radius": 2.45,
+          "height": 1.2,
+          "radius_top": 0.18,
+          "segments": 8,
+          "material": {"color": "#efc457"}
+        },
+        {
+          "id": "bandstand-lantern-top",
+          "type": "cylinder",
+          "position": [0.0, 2.35, 0.0],
+          "radius": 0.25,
+          "height": 0.35,
+          "segments": 8,
+          "material": {"color": "#f6f1e6"}
+        },
+        {
+          "id": "bandstand-finial",
+          "type": "sphere",
+          "position": [0.0, 2.65, 0.0],
+          "radius": 0.12,
+          "material": {"color": "#efc457"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Nineteenth-century octagonal bandstand, off-white painted cast-iron columns, white openwork balustrade, gold and cream scalloped roof, small lantern top and gold finial; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "plane-tree-0-trunk",
+      "type": "cylinder",
+      "position": [-1.35, 1.153, -3.6],
+      "radius": 0.2,
+      "height": 4.3,
+      "radius_top": 0.16,
+      "material": {"color": "#d6cbb2"}
+    },
+    {
+      "id": "plane-tree-0-foliage",
+      "type": "sphere",
+      "position": [-1.35, 4.128, -3.6],
+      "radius": 1.5,
+      "material": {"color": "#b8c48e"}
+    },
+    {
+      "id": "plane-tree-0-foliage-2",
+      "type": "sphere",
+      "position": [-0.45, 3.903, -3.9],
+      "radius": 1.125,
+      "material": {"color": "#c4cd98"}
+    },
+    {
+      "id": "plane-tree-1-trunk",
+      "type": "cylinder",
+      "position": [1.75, 1.253, -4.2],
+      "radius": 0.2,
+      "height": 4.5,
+      "radius_top": 0.16,
+      "material": {"color": "#d6cbb2"}
+    },
+    {
+      "id": "plane-tree-1-foliage",
+      "type": "sphere",
+      "position": [1.75, 4.383, -4.2],
+      "radius": 1.6,
+      "material": {"color": "#b8c48e"}
+    },
+    {
+      "id": "plane-tree-1-foliage-2",
+      "type": "sphere",
+      "position": [0.85, 4.143, -4.5],
+      "radius": 1.2,
+      "material": {"color": "#c4cd98"}
+    },
+    {
+      "id": "plane-tree-2-trunk",
+      "type": "cylinder",
+      "position": [-2.4, 1.503, -6.8],
+      "radius": 0.2,
+      "height": 5.0,
+      "radius_top": 0.16,
+      "material": {"color": "#d6cbb2"}
+    },
+    {
+      "id": "plane-tree-2-foliage",
+      "type": "sphere",
+      "position": [-2.4, 4.993, -6.8],
+      "radius": 1.8,
+      "material": {"color": "#b8c48e"}
+    },
+    {
+      "id": "plane-tree-3-trunk",
+      "type": "cylinder",
+      "position": [-4.2, 2.003, -13.0],
+      "radius": 0.2,
+      "height": 6.0,
+      "radius_top": 0.16,
+      "material": {"color": "#d6cbb2"}
+    },
+    {
+      "id": "plane-tree-3-foliage",
+      "type": "sphere",
+      "position": [-4.2, 6.323, -13.0],
+      "radius": 2.4,
+      "material": {"color": "#b8c48e"}
+    },
+    {
+      "id": "plane-tree-4-trunk",
+      "type": "cylinder",
+      "position": [4.6, 2.103, -14.0],
+      "radius": 0.2,
+      "height": 6.2,
+      "radius_top": 0.16,
+      "material": {"color": "#d6cbb2"}
+    },
+    {
+      "id": "plane-tree-4-foliage",
+      "type": "sphere",
+      "position": [4.6, 6.523, -14.0],
+      "radius": 2.4,
+      "material": {"color": "#b8c48e"}
+    },
+    {
+      "id": "garland-cable",
+      "type": "cylinder",
+      "position": [0.2, 2.003, -3.9],
+      "radius": 0.005,
+      "height": 3.1,
+      "rotation_deg": [0.0, 5.5, 90.0],
+      "material": {"color": "#e8dcc4"}
+    },
+    {
+      "id": "bulb-0",
+      "type": "sphere",
+      "position": [-1.2, 1.881, -3.9],
+      "radius": 0.035,
+      "material": {"color": "#fff1c4", "emissive": "#ffe39a", "emissive_intensity": 1.0}
+    },
+    {
+      "id": "bulb-1",
+      "type": "sphere",
+      "position": [-0.8, 1.843, -3.92],
+      "radius": 0.035,
+      "material": {"color": "#fff1c4", "emissive": "#ffe39a", "emissive_intensity": 1.0}
+    },
+    {
+      "id": "bulb-2",
+      "type": "sphere",
+      "position": [-0.4, 1.821, -3.94],
+      "radius": 0.035,
+      "material": {"color": "#fff1c4", "emissive": "#ffe39a", "emissive_intensity": 1.0}
+    },
+    {
+      "id": "bulb-3",
+      "type": "sphere",
+      "position": [0.0, 1.813, -3.96],
+      "radius": 0.035,
+      "material": {"color": "#fff1c4", "emissive": "#ffe39a", "emissive_intensity": 1.0}
+    },
+    {
+      "id": "bulb-4",
+      "type": "sphere",
+      "position": [0.4, 1.821, -3.98],
+      "radius": 0.035,
+      "material": {"color": "#fff1c4", "emissive": "#ffe39a", "emissive_intensity": 1.0}
+    },
+    {
+      "id": "bulb-5",
+      "type": "sphere",
+      "position": [0.8, 1.843, -4.0],
+      "radius": 0.035,
+      "material": {"color": "#fff1c4", "emissive": "#ffe39a", "emissive_intensity": 1.0}
+    },
+    {
+      "id": "bulb-6",
+      "type": "sphere",
+      "position": [1.2, 1.881, -4.02],
+      "radius": 0.035,
+      "material": {"color": "#fff1c4", "emissive": "#ffe39a", "emissive_intensity": 1.0}
+    },
+    {
+      "id": "facade-0",
+      "type": "box",
+      "position": [-6.5, 2.503, -24.0],
+      "size": [6.0, 7.0, 0.5],
+      "material": {"color": "#f3e6cc"}
+    },
+    {
+      "id": "facade-1",
+      "type": "box",
+      "position": [0.5, 3.253, -24.0],
+      "size": [7.0, 8.5, 0.5],
+      "material": {"color": "#f7efdf"}
+    },
+    {
+      "id": "facade-2",
+      "type": "box",
+      "position": [7.5, 2.253, -24.0],
+      "size": [6.0, 6.5, 0.5],
+      "material": {"color": "#f2dcb0"}
+    },
+    {
+      "id": "lamppost",
+      "type": "gltf",
+      "name": "old lamppost",
+      "position": [-0.95, 0.603, -5.2],
+      "src": null,
+      "target_height_m": 3.2,
+      "fallback": [
+        {
+          "id": "lamppost-shaft",
+          "type": "cylinder",
+          "position": [0.0, -0.15, 0.0],
+          "radius": 0.06,
+          "height": 2.9,
+          "material": {"color": "#efe6d2"}
+        },
+        {
+          "id": "lamppost-lantern",
+          "type": "box",
+          "position": [0.0, 1.45, 0.0],
+          "size": [0.25, 0.35, 0.25],
+          "material": {"color": "#fbf0d2", "emissive": "#ffe7b0", "emissive_intensity": 0.5}
+        }
+      ],
+      "pixal3d": {
+        "brief": "1900-style public garden lamppost, cream fluted shaft, four-sided clear glass lantern with a gold crown; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "bench",
+      "type": "gltf",
+      "name": "park bench",
+      "position": [2.6, -0.577, -3.4],
+      "src": null,
+      "target_height_m": 0.85,
+      "rotation_deg": [0.0, -20.0, 0.0],
+      "fallback": [
+        {
+          "id": "bench-seat",
+          "type": "box",
+          "position": [0.0, -0.12, 0.0],
+          "size": [1.6, 0.06, 0.45],
+          "material": {"color": "#dcc39b"}
+        },
+        {
+          "id": "bench-back",
+          "type": "box",
+          "position": [0.0, 0.15, -0.2],
+          "size": [1.6, 0.4, 0.05],
+          "material": {"color": "#dcc39b"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Park bench with light wooden slats and cream painted cast-iron legs; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    }
+  ],
+  "constraints": {"min_lstar": 35},
+  "notes": [
+    "The bandstand is offset to the right: its golden roof fills the right of the extension, the sky stays clear in the centre.",
+    "The crowns of the nearby plane trees spill over the top of the frame: a believable continuation above the TV.",
+    "The whole bandstand is one Pixal3D slot (fallback: 13 primitives).",
+    "Light, soft green foliage (L* > 70): no dark masses of trees."
+  ]
+}

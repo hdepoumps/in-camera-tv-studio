@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+web/node_modules/
+web/dist/
+data/
+local/
+config/local.yaml
+*.egg-info/
+.claude/
+*.blend1

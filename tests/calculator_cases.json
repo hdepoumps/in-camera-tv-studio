@@ -1,0 +1,207 @@
+{
+  "description": "Shared regression cases for the Setup Calculator (Python studio.geometry.calculator and the TypeScript calculator). 'config' uses the structure of config/studio.yaml (values not listed: defaults). Heights from the floor, distances in metres. 'instruction_texts' are the English templates emitted by the Python calculator, in order (informative).",
+  "tolerances": {
+    "default_abs": 0.001,
+    "seam_px": 0.5,
+    "seam_pct": 0.05,
+    "tv_blur_px": 0.01
+  },
+  "cases": [
+    {
+      "name": "brief_worked_example",
+      "config": {
+        "hardware": {
+          "tv": {
+            "resolution_px": [
+              3840,
+              2160
+            ],
+            "active_area_m": [
+              1.66,
+              0.934
+            ],
+            "active_bottom_height_m": 0.552
+          },
+          "camera": {
+            "resolution_px": [
+              1080,
+              1920
+            ],
+            "focal_mm_equiv": 60.0,
+            "aperture_equiv": 6.3,
+            "focal_px_estimate": 3200.0
+          }
+        },
+        "thresholds": {
+          "tv_blur_min_px": 2.0,
+          "tv_blur_target_px": 3.0,
+          "head_margin_px": 40
+        }
+      },
+      "assumptions": {
+        "camera_height_m": 1.15,
+        "camera_to_presenter_m": 2.0,
+        "presenter_to_screen_m": 0.6,
+        "head_top_height_m": 1.37,
+        "head_margin_m": 0.05,
+        "table_height_m": 0.75,
+        "camera_to_table_m": 1.7
+      },
+      "expected": {
+        "head_on_tv_m": 1.436,
+        "screen_top_min_m": 1.486,
+        "screen_top_actual_m": 1.486,
+        "head_margin_on_tv_m": 0.05,
+        "field_at_tv_m": [
+          0.8775,
+          1.56
+        ],
+        "seam_px": 545.961538,
+        "seam_pct": 28.461538,
+        "tv_blur_px": 6.812794,
+        "min_gap_2px_m": 0.176139,
+        "min_gap_3px_m": 0.264209,
+        "table_hides_bottom": false,
+        "table_on_tv_m": 0.538235,
+        "side_extension_needed": false,
+        "moire_verdict": "ok"
+      },
+      "instruction_texts": [
+        "The table does not hide the bottom of the screen: raise it by {cm} cm",
+        "Or move the table {cm} cm further from the camera"
+      ]
+    },
+    {
+      "name": "default_assumptions",
+      "config": {
+        "hardware": {
+          "tv": {
+            "resolution_px": [
+              3840,
+              2160
+            ],
+            "active_area_m": [
+              1.66,
+              0.934
+            ],
+            "active_bottom_height_m": 0.53
+          },
+          "camera": {
+            "resolution_px": [
+              1080,
+              1920
+            ],
+            "focal_mm_equiv": 60.0,
+            "aperture_equiv": 6.3,
+            "focal_px_estimate": 3200.0
+          }
+        },
+        "thresholds": {
+          "tv_blur_min_px": 2.0,
+          "tv_blur_target_px": 3.0,
+          "head_margin_px": 40
+        }
+      },
+      "assumptions": {
+        "camera_height_m": 1.15,
+        "camera_to_presenter_m": 2.0,
+        "presenter_to_screen_m": 0.35,
+        "head_top_height_m": 1.37,
+        "head_margin_m": 0.05,
+        "table_height_m": 0.75,
+        "camera_to_table_m": 1.7
+      },
+      "expected": {
+        "head_on_tv_m": 1.4085,
+        "screen_top_min_m": 1.4585,
+        "screen_top_actual_m": 1.464,
+        "head_margin_on_tv_m": 0.0555,
+        "field_at_tv_m": [
+          0.793125,
+          1.41
+        ],
+        "seam_px": 531.925532,
+        "seam_pct": 27.730496,
+        "tv_blur_px": 3.97413,
+        "min_gap_2px_m": 0.176139,
+        "min_gap_3px_m": 0.264209,
+        "table_hides_bottom": true,
+        "table_on_tv_m": 0.597059,
+        "side_extension_needed": false,
+        "moire_verdict": "ok"
+      },
+      "instruction_texts": [
+        "Setup OK: seam, head margin, table and moire are all fine."
+      ]
+    },
+    {
+      "name": "too_close_head_high_wide_field",
+      "config": {
+        "hardware": {
+          "tv": {
+            "resolution_px": [
+              3840,
+              2160
+            ],
+            "active_area_m": [
+              1.66,
+              0.934
+            ],
+            "active_bottom_height_m": 0.53
+          },
+          "camera": {
+            "resolution_px": [
+              1080,
+              1920
+            ],
+            "focal_mm_equiv": 60.0,
+            "aperture_equiv": 6.3,
+            "focal_px_estimate": 3200.0
+          }
+        },
+        "thresholds": {
+          "tv_blur_min_px": 2.0,
+          "tv_blur_target_px": 3.0,
+          "head_margin_px": 40
+        }
+      },
+      "assumptions": {
+        "camera_height_m": 1.2,
+        "camera_to_presenter_m": 4.9,
+        "presenter_to_screen_m": 0.15,
+        "head_top_height_m": 1.45,
+        "head_margin_m": 0.05,
+        "table_height_m": 0.8,
+        "camera_to_table_m": 4.0
+      },
+      "expected": {
+        "head_on_tv_m": 1.457653,
+        "screen_top_min_m": 1.507653,
+        "screen_top_actual_m": 1.464,
+        "head_margin_on_tv_m": 0.006347,
+        "field_at_tv_m": [
+          1.704375,
+          3.03
+        ],
+        "seam_px": 792.212871,
+        "seam_pct": 41.287129,
+        "tv_blur_px": 0.682687,
+        "min_gap_2px_m": 0.43944,
+        "min_gap_3px_m": 0.65916,
+        "table_hides_bottom": true,
+        "table_on_tv_m": 0.695,
+        "side_extension_needed": true,
+        "moire_verdict": "risk"
+      },
+      "instruction_texts": [
+        "Move the chair back by {cm} cm: too close to the screen for moire",
+        "Panel blur: {blur} TV pixels (target {target}, minimum {minimum}).",
+        "The head projects to {head} m on the TV: the top of the screen must be at least {required} m above the floor (it is at {actual} m).",
+        "Raise the TV by {cm} cm",
+        "Or raise the camera by {cm} cm",
+        "Head margin below the seam: {px} px (minimum {minimum} px).",
+        "The field at the TV plane ({field} m) is wider than the screen ({width} m): a side extension is needed, or move the camera closer."
+      ]
+    }
+  ]
+}

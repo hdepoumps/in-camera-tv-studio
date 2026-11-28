@@ -1,0 +1,6 @@
+{
+  "ffmpeg not found: recording with OpenCV (no colour tags, no audio)": "ffmpeg introuvable : enregistrement avec OpenCV (sans étiquettes de couleur ni son)",
+  "Audio recording unavailable: {reason}": "Enregistrement du son indisponible : {reason}",
+  "Could not add the audio track: the video was saved without sound": "Impossible d'ajouter la piste audio : la vidéo a été enregistrée sans son",
+  "The video could not be finalised: the recording is kept as {file} (readable, without the index at the start)": "La vidéo n'a pas pu être finalisée : l'enregistrement est gardé sous {file} (lisible, sans l'index au début)"
+}

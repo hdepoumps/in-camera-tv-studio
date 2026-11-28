@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "id": "cartes-hemicycle-gallery",
+  "name": "Hemicycle from the gallery",
+  "brand": "cartes",
+  "description": "An empty, light parliament chamber seen from a gallery: tiers of oak desks and rose velvet seats rising to the opposite public gallery under a glowing glass roof.",
+  "translations": {
+    "fr": {
+      "name": "Hémicycle vu de la tribune",
+      "description": "Un hémicycle vide et lumineux vu d'une tribune : gradins de pupitres en chêne et de fauteuils en velours rose montant vers la tribune du public, sous une verrière lumineuse."
+    }
+  },
+  "palette": {
+    "paper": "#efe9dd",
+    "white": "#ffffff",
+    "violet_mid": "#6d4ba3",
+    "violet_soft": "#9c7fd6",
+    "lavender": "#d9c7ff",
+    "lavender_velvet": "#c9b6ea",
+    "greige": "#d8d0c0",
+    "greige_dark": "#c2b8a4",
+    "light_oak": "#d6b48a",
+    "tier_wood": "#dcc29c",
+    "rose_velvet": "#d9a396",
+    "cream_stone": "#ece3d1",
+    "plaster": "#f2eadb"
+  },
+  "background": {"type": "gradient", "top": "#f6f1e8", "bottom": "#efe9dd"},
+  "lights": [
+    {"type": "hemisphere", "color": "#fbf8f2", "ground_color": "#efe6d6", "intensity": 1.8},
+    {"type": "directional", "color": "#fff4e6", "intensity": 1.4, "direction": [0.3214, -0.766, -0.5567]}
+  ],
+  "key_light": {
+    "direction": [-0.3214, 0.766, 0.5567],
+    "color_temperature_k": 5200,
+    "description": "Daylight through the glass roof from the upper left, in front of the backdrop: ring light on the left, about 30 degrees."
+  },
+  "objects": [
+    {
+      "id": "gallery-railing",
+      "type": "gltf",
+      "name": "gallery parapet with velvet rail",
+      "position": [0.0, -0.592, -0.6],
+      "src": "models/gallery-railing.glb",
+      "target_height_m": 0.81,
+      "fallback": [
+        {
+          "id": "gallery-railing-body",
+          "type": "box",
+          "name": "parapet body",
+          "position": [0, -0.03, 0],
+          "size": [4.0, 0.75, 0.3],
+          "material": {"color": "#e9dfcc"}
+        },
+        {
+          "id": "gallery-railing-velvet",
+          "type": "box",
+          "name": "velvet rail",
+          "position": [0, 0.376, 0],
+          "size": [4.0, 0.06, 0.26],
+          "material": {"color": "#c9b6ea"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Section of a public-gallery parapet of a parliament chamber, 2 m long and 0.81 m high: smooth cream limestone body with a simple moulded base, topped by a padded handrail in light lavender velvet; single object, whole in the frame, plain neutral background, flat lighting, three-quarter view, light matte colours, no text, no symbols.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "tier-mass",
+      "type": "box",
+      "name": "stepped floor of the tiers",
+      "position": [0, -2.037, -12.562],
+      "size": [16.0, 0.3, 12.062],
+      "material": {"color": "#dcc29c"},
+      "rotation_deg": [24.228, 0, 0]
+    },
+    {
+      "id": "desks-4",
+      "type": "box",
+      "name": "desks of row 4",
+      "position": [0.0, -1.955, -11.445],
+      "size": [14.0, 0.79, 0.45],
+      "material": {"color": "#d6b48a"}
+    },
+    {
+      "id": "seats-4",
+      "type": "box",
+      "name": "seats of row 4",
+      "position": [0.0, -1.6, -11.85],
+      "size": [14.0, 0.6, 0.4],
+      "material": {"color": "#d9a396"}
+    },
+    {
+      "id": "desks-5",
+      "type": "box",
+      "name": "desks of row 5",
+      "position": [0.0, -1.505, -12.445],
+      "size": [14.0, 0.79, 0.45],
+      "material": {"color": "#d6b48a"}
+    },
+    {
+      "id": "seats-5",
+      "type": "box",
+      "name": "seats of row 5",
+      "position": [0.0, -1.15, -12.85],
+      "size": [14.0, 0.6, 0.4],
+      "material": {"color": "#d9a396"}
+    },
+    {
+      "id": "desks-6",
+      "type": "box",
+      "name": "desks of row 6",
+      "position": [0.0, -1.055, -13.445],
+      "size": [14.0, 0.79, 0.45],
+      "material": {"color": "#d6b48a"}
+    },
+    {
+      "id": "seats-6",
+      "type": "box",
+      "name": "seats of row 6",
+      "position": [0.0, -0.7, -13.85],
+      "size": [14.0, 0.6, 0.4],
+      "material": {"color": "#d9a396"}
+    },
+    {
+      "id": "desks-7",
+      "type": "box",
+      "name": "desks of row 7",
+      "position": [0.0, -0.605, -14.445],
+      "size": [14.0, 0.79, 0.45],
+      "material": {"color": "#d6b48a"}
+    },
+    {
+      "id": "seats-7",
+      "type": "box",
+      "name": "seats of row 7",
+      "position": [0.0, -0.25, -14.85],
+      "size": [14.0, 0.6, 0.4],
+      "material": {"color": "#d9a396"}
+    },
+    {
+      "id": "desks-8",
+      "type": "box",
+      "name": "desks of row 8",
+      "position": [0.0, -0.155, -15.445],
+      "size": [14.0, 0.79, 0.45],
+      "material": {"color": "#d6b48a"}
+    },
+    {
+      "id": "seats-8",
+      "type": "box",
+      "name": "seats of row 8",
+      "position": [0.0, 0.2, -15.85],
+      "size": [14.0, 0.6, 0.4],
+      "material": {"color": "#d9a396"}
+    },
+    {
+      "id": "desks-9",
+      "type": "box",
+      "name": "desks of row 9",
+      "position": [0.0, 0.295, -16.445],
+      "size": [14.0, 0.79, 0.45],
+      "material": {"color": "#d6b48a"}
+    },
+    {
+      "id": "seats-9",
+      "type": "box",
+      "name": "seats of row 9",
+      "position": [0.0, 0.65, -16.85],
+      "size": [14.0, 0.6, 0.4],
+      "material": {"color": "#d9a396"}
+    },
+    {
+      "id": "desks-10-l",
+      "type": "box",
+      "name": "desks of row 10",
+      "position": [-3.1, 0.745, -17.445],
+      "size": [7.8, 0.79, 0.45],
+      "material": {"color": "#d6b48a"}
+    },
+    {
+      "id": "seats-10-l",
+      "type": "box",
+      "name": "seats of row 10",
+      "position": [-3.1, 1.1, -17.85],
+      "size": [7.8, 0.6, 0.4],
+      "material": {"color": "#d9a396"}
+    },
+    {
+      "id": "desks-10-r",
+      "type": "box",
+      "name": "desks of row 10",
+      "position": [4.6, 0.745, -17.445],
+      "size": [4.8, 0.79, 0.45],
+      "material": {"color": "#d6b48a"}
+    },
+    {
+      "id": "seats-10-r",
+      "type": "box",
+      "name": "seats of row 10",
+      "position": [4.6, 1.1, -17.85],
+      "size": [4.8, 0.6, 0.4],
+      "material": {"color": "#d9a396"}
+    },
+    {
+      "id": "desk",
+      "type": "box",
+      "name": "desk",
+      "position": [1.5, 0.745, -17.445],
+      "size": [1.4, 0.79, 0.45],
+      "material": {"color": "#d6b48a"}
+    },
+    {
+      "id": "seat",
+      "type": "gltf",
+      "name": "assembly seat",
+      "position": [1.5, 0.875, -17.635],
+      "src": "models/seat.glb",
+      "target_height_m": 1.1,
+      "fallback": [
+        {
+          "id": "seat-fallback",
+          "type": "box",
+          "name": "seat",
+          "position": [0, 0.225, -0.215],
+          "size": [1.4, 0.6, 0.4],
+          "material": {"color": "#d9a396"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "One tip-up auditorium armchair of a parliament chamber, empty: rounded padded high back and padded seat in light terracotta-rose velvet, slim light oak armrests, a single short light oak pedestal foot; single object, whole in the frame, plain neutral background, flat lighting, straight front view (side and back views added for the multi-view generator), light matte colours, no text, no symbols.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "under-gallery-panelling",
+      "type": "box",
+      "name": "wood panelling under the far gallery",
+      "position": [0, 1.275, -20.35],
+      "size": [16.0, 1.85, 0.3],
+      "material": {"color": "#dcc4a0"}
+    },
+    {
+      "id": "gallery-slab",
+      "type": "box",
+      "name": "far gallery floor slab",
+      "position": [0, 2.325, -19.25],
+      "size": [16.0, 0.25, 1.9],
+      "material": {"color": "#ece3d1"}
+    },
+    {
+      "id": "gallery-parapet",
+      "type": "box",
+      "name": "far gallery parapet (seam)",
+      "position": [0, 2.925, -18.35],
+      "size": [16.0, 0.95, 0.2],
+      "material": {"color": "#ece3d1"}
+    },
+    {
+      "id": "gallery-coping",
+      "type": "box",
+      "name": "parapet coping",
+      "position": [0, 3.475, -18.35],
+      "size": [16.0, 0.15, 0.4],
+      "material": {"color": "#ece3d1"}
+    },
+    {
+      "id": "gallery-wall",
+      "type": "box",
+      "name": "back wall of the upper gallery",
+      "position": [0, 4.025, -20.35],
+      "size": [16.0, 3.15, 0.3],
+      "material": {"color": "#f2eadb"}
+    },
+    {
+      "id": "column-0",
+      "type": "cylinder",
+      "name": "gallery column",
+      "position": [-3.45, 3.725, -19.238],
+      "radius": 0.22,
+      "height": 2.55,
+      "segments": 16,
+      "material": {"color": "#f3ece0"}
+    },
+    {
+      "id": "column-1",
+      "type": "cylinder",
+      "name": "gallery column",
+      "position": [-1.15, 3.725, -19.56],
+      "radius": 0.22,
+      "height": 2.55,
+      "segments": 16,
+      "material": {"color": "#f3ece0"}
+    },
+    {
+      "id": "column-2",
+      "type": "cylinder",
+      "name": "gallery column",
+      "position": [1.15, 3.725, -19.56],
+      "radius": 0.22,
+      "height": 2.55,
+      "segments": 16,
+      "material": {"color": "#f3ece0"}
+    },
+    {
+      "id": "column-3",
+      "type": "cylinder",
+      "name": "gallery column",
+      "position": [3.45, 3.725, -19.238],
+      "radius": 0.22,
+      "height": 2.55,
+      "segments": 16,
+      "material": {"color": "#f3ece0"}
+    },
+    {
+      "id": "entablature",
+      "type": "box",
+      "name": "entablature over the colonnade",
+      "position": [0, 5.3, -19.6],
+      "size": [16.0, 0.6, 0.6],
+      "material": {"color": "#efe6d6"}
+    },
+    {
+      "id": "ceiling-ring",
+      "type": "box",
+      "name": "coffered ceiling ring",
+      "position": [0, 5.65, -19.75],
+      "size": [16.0, 0.1, 1.5],
+      "material": {"color": "#f4eee4"}
+    },
+    {
+      "id": "laylight",
+      "type": "plane",
+      "name": "glass roof (laylight)",
+      "position": [0, 5.75, -9.5],
+      "size": [24.0, 19.0],
+      "rotation_deg": [90.0, 0.0, 0.0],
+      "material": {"color": "#fbf6ec", "lit": false}
+    },
+    {
+      "id": "pendant-lamp",
+      "type": "gltf",
+      "name": "opaline pendant lamp",
+      "position": [1.9, 4.625, -12.5],
+      "src": "models/pendant-lamp.glb",
+      "target_height_m": 2.35,
+      "fallback": [
+        {
+          "id": "pendant-lamp-rod",
+          "type": "cylinder",
+          "position": [0, 0.125, 0],
+          "radius": 0.02,
+          "height": 2.1,
+          "segments": 8,
+          "material": {"color": "#cdb98f"}
+        },
+        {
+          "id": "pendant-lamp-globe",
+          "type": "sphere",
+          "position": [0, -0.925, 0],
+          "radius": 0.25,
+          "material": {"color": "#fff4e0", "emissive": "#fff4e0", "emissive_intensity": 1.0}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Classic pendant lamp for a large institutional hall: a long slender light-brass rod with a small ceiling canopy and a round opaline glass globe at the bottom; single object, whole in the frame, plain neutral background, flat lighting, three-quarter view, light matte colours.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "lamp-rod-1",
+      "type": "cylinder",
+      "name": "pendant rod",
+      "position": [-1.9, 4.75, -12.5],
+      "radius": 0.02,
+      "height": 2.1,
+      "segments": 8,
+      "material": {"color": "#cdb98f"}
+    },
+    {
+      "id": "lamp-globe-1",
+      "type": "sphere",
+      "name": "opaline globe",
+      "position": [-1.9, 3.7, -12.5],
+      "radius": 0.25,
+      "material": {"color": "#fff4e0", "emissive": "#fff4e0", "emissive_intensity": 1.0}
+    }
+  ],
+  "constraints": {"min_lstar": 35},
+  "blender": {
+    "blend": "scene.blend",
+    "build": "build.py",
+    "loop_frames": 250,
+    "fps": 25,
+    "relight": {
+      "key_light": "KEY_LIGHT",
+      "world": true,
+      "azimuth_range_deg": [-60, 60],
+      "elevation_range_deg": [30, 75],
+      "color_temperature_range_k": [4300, 6200]
+    },
+    "preview": "preview.png",
+    "status": "draft"
+  },
+  "notes": [
+    "Viewpoint: the presenter sits in a gallery on the rostrum side of a generic hemicycle (about 30 m wide), above and behind the president's desk; the tiers rise in front towards the opposite public gallery. The rostrum itself is below the frame.",
+    "The seam (top edge of the TV) falls on the plain cream parapet of the opposite gallery, about 21 m away; the caption area above the head shows its coping, the colonnade and the entablature.",
+    "Seats are a light terracotta-rose velvet (no dark red), desks light oak, stone and plaster cream: no large dark area.",
+    "Neutral: no flags, no emblems, no text, no people.",
+    "The three.js objects are the gallery mockup; the realistic, animated version is the Blender scene (blender section, build.py, NOTES.md)."
+  ]
+}

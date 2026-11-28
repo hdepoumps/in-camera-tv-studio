@@ -1,0 +1,21 @@
+{
+  "Move the chair back by {cm} cm: too close to the screen for moire": "Recule la chaise de {cm} cm : trop près de l'écran pour le moiré",
+  "Panel blur: {blur} TV pixels (target {target}, minimum {minimum}).": "Flou de la dalle : {blur} pixels de TV (cible {target}, minimum {minimum}).",
+  "The head projects to {head} m on the TV: the top of the screen must be at least {required} m above the floor (it is at {actual} m).": "La tête se projette à {head} m sur la TV : le haut de l'écran doit être à au moins {required} m du sol (il est à {actual} m).",
+  "Raise the TV by {cm} cm": "Monte la TV de {cm} cm",
+  "Or raise the camera by {cm} cm": "Ou monte la caméra de {cm} cm",
+  "Or move the chair {cm} cm closer to the screen": "Ou avance la chaise de {cm} cm vers l'écran",
+  "Head margin below the seam: {px} px (minimum {minimum} px).": "Marge de la tête sous la couture : {px} px (minimum {minimum} px).",
+  "The table does not hide the bottom of the screen: raise it by {cm} cm": "La table ne cache pas le bas de l'écran : monte-la de {cm} cm",
+  "Or move the table {cm} cm further from the camera": "Ou éloigne la table de la caméra de {cm} cm",
+  "The field at the TV plane ({field} m) is wider than the screen ({width} m): a side extension is needed, or move the camera closer.": "Le champ au plan de la TV ({field} m) est plus large que l'écran ({width} m) : il faut une extension latérale, ou rapprocher la caméra.",
+  "Setup OK: seam, head margin, table and moire are all fine.": "Installation correcte : couture, marge de la tête, table et moiré sont bons.",
+  "The probe seems to be behind the screen plane: check the geometry calibration.": "La sonde semble derrière le plan de l'écran : vérifie la calibration géométrique.",
+  "Placement OK: {cm} cm from the screen, panel blur {blur} TV pixels.": "Placement correct : {cm} cm de l'écran, flou de la dalle {blur} pixels de TV.",
+  "{found} geometry marker(s) recognised, at least {required} are needed: check that the pattern is displayed and that the screen is in the frame.": "{found} marqueur(s) de géométrie reconnu(s), il en faut au moins {required} : vérifie que la mire est affichée et que l'écran est dans le cadre.",
+  "The TV pose could not be computed (solvePnP did not converge).": "Impossible de calculer la position de la TV (solvePnP n'a pas convergé).",
+  "The TV -> camera homography could not be computed (degenerate points).": "Impossible de calculer l'homographie TV -> caméra (points dégénérés).",
+  "The top edge of the TV is parallel to the camera rays: degenerate geometry.": "Le bord haut de la TV est parallèle aux rayons de la caméra : géométrie dégénérée.",
+  "No ChArUco image was provided.": "Aucune image ChArUco n'a été fournie.",
+  "Only {usable} usable ChArUco view(s) out of {total} (minimum {minimum}): film the board from more angles.": "Seulement {usable} vue(s) ChArUco exploitable(s) sur {total} (minimum {minimum}) : filme la mire sous davantage d'angles."
+}

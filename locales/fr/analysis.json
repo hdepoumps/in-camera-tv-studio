@@ -1,0 +1,18 @@
+{
+  "Moire is visible on the filmed TV: move away from the screen (bring the chair a few centimetres towards the camera), keep the focus on yourself, then measure again.": "Du moiré est visible sur la TV filmée : éloigne-toi de l'écran (avance la chaise de quelques centimètres vers la caméra), garde la mise au point sur toi, puis relance la mesure.",
+  "The moire pattern cannot be read: check that the TV is fully visible, then measure again.": "La mire de moiré est illisible : vérifie que la TV est entièrement visible, puis relance la mesure.",
+  "Move the ring light: it is lighting the screen and the blacks are lifted. Place it more to the side, aimed at you and not at the TV, switch off or cover other lights aimed at the panel, then run the test again.": "Déplace la ring light : elle éclaire l'écran et les noirs remontent. Place-la plus sur le côté, orientée vers toi et pas vers la TV, éteins ou masque les autres lumières qui visent la dalle, puis relance le test.",
+  "A reflection is visible on the screen: move the ring light or the bright object reflected in the panel, then run the test again.": "Un reflet est visible sur l'écran : déplace la ring light ou l'objet lumineux qui se reflète dans la dalle, puis relance le test.",
+  "The TV area cannot be found for the black test: restart the calibration.": "Zone de la TV introuvable pour le test des noirs : relance la calibration.",
+  "The image is clipped ({pct} % of the pixels): lower the ISO to {iso}, then restart the calibration.": "L'image est écrêtée ({pct} % des pixels) : baisse l'ISO à {iso}, puis relance la calibration.",
+  "The image is clipped ({pct} % of the pixels): lower the ISO by about {ev} stops, then restart the calibration.": "L'image est écrêtée ({pct} % des pixels) : baisse l'ISO d'environ {ev} IL, puis relance la calibration.",
+  "The image is overexposed: lower the ISO to {iso}, then restart the calibration.": "L'image est surexposée : baisse l'ISO à {iso}, puis relance la calibration.",
+  "The image is overexposed: lower the ISO by about {ev} stops, then restart the calibration.": "L'image est surexposée : baisse l'ISO d'environ {ev} IL, puis relance la calibration.",
+  "The image is underexposed: raise the ISO to {iso}, then restart the calibration.": "L'image est sous-exposée : monte l'ISO à {iso}, puis relance la calibration.",
+  "The image is underexposed: raise the ISO by about {ev} stops, then restart the calibration.": "L'image est sous-exposée : monte l'ISO d'environ {ev} IL, puis relance la calibration.",
+  "Your face is clipped: dim the ring light by about {pct} % (or move it slightly away).": "Ton visage est écrêté : baisse la ring light d'environ {pct} % (ou éloigne-la un peu).",
+  "Your face is overexposed: dim the ring light by about {pct} % (or move it slightly away).": "Ton visage est surexposé : baisse la ring light d'environ {pct} % (ou éloigne-la un peu).",
+  "Your face is underexposed: brighten the ring light by about {pct} %.": "Ton visage est sous-exposé : augmente la ring light d'environ {pct} %.",
+  "Your face is underexposed: brighten the ring light by about {pct} % (or move it closer).": "Ton visage est sous-exposé : augmente la ring light d'environ {pct} % (ou rapproche-la).",
+  "Exposure is correct.": "L'exposition est correcte."
+}

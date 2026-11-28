@@ -1,0 +1,6 @@
+{
+  "No frame from the camera: check its connection": "Aucune image de la caméra : vérifie son branchement",
+  "The camera did not see the pattern \"{name}\" (id {id}): check that it films the whole TV": "La caméra n'a pas vu la mire « {name} » (id {id}) : vérifie qu'elle filme toute la TV",
+  "The camera stream ended before the pattern \"{name}\" (id {id})": "Le flux de la caméra s'est arrêté avant la mire « {name} » (id {id})",
+  "The pattern \"{name}\" (id {id}) was seen but not long enough: check the camera stream": "La mire « {name} » (id {id}) a été vue mais pas assez longtemps : vérifie le flux de la caméra"
+}

@@ -1,0 +1,594 @@
+{
+  "version": 1,
+  "id": "fanfa-festive-street",
+  "name": "Festive street",
+  "brand": "fanfa",
+  "description": "A narrow old-town street in the Basque style: white facades with red half-timbering, shutters, red / white / gold pennants overhead.",
+  "translations": {
+    "fr": {
+      "name": "Rue en fête",
+      "description": "Ruelle du Petit Bayonne : façades blanches à colombages rouges, volets, fanions rouge / blanc / or au-dessus."
+    }
+  },
+  "palette": {
+    "cream": "#fcf3dc",
+    "gold": "#efc457",
+    "red": "#e8433f",
+    "basque_red_light": "#c84446",
+    "timber_red": "#d6584f",
+    "white": "#ffffff",
+    "wall": "#f6f1e7",
+    "cobbles": "#ddd5c5",
+    "light_wood": "#efe3cc",
+    "sky": "#f6dc98"
+  },
+  "background": {"type": "gradient", "top": "#f6dc98", "bottom": "#fcf3dc"},
+  "lights": [
+    {"type": "hemisphere", "color": "#fff8ea", "intensity": 1.8, "ground_color": "#efe6d3"},
+    {"type": "directional", "color": "#fff1dc", "intensity": 1.4, "direction": [-0.499, -0.499, -0.709]}
+  ],
+  "key_light": {
+    "direction": [0.499, 0.499, 0.709],
+    "color_temperature_k": 5200,
+    "description": "Late-morning sun along the street, from the right: ring light on the right, about 35 degrees."
+  },
+  "objects": [
+    {
+      "id": "cobbles",
+      "type": "plane",
+      "name": "light cobbles",
+      "position": [0.0, -0.997, -6.0],
+      "size": [6.0, 12.0],
+      "rotation_deg": [-90.0, 0.0, 0.0],
+      "material": {"color": "#ddd5c5"}
+    },
+    {
+      "id": "back-wall",
+      "type": "box",
+      "name": "house at the end of the street",
+      "position": [0.0, 0.653, -10.0],
+      "size": [8.0, 3.3, 0.3],
+      "material": {"color": "#f6f1e7"}
+    },
+    {
+      "id": "back-beam",
+      "type": "box",
+      "position": [0.0, 0.753, -9.84],
+      "size": [8.0, 0.14, 0.03],
+      "material": {"color": "#d6584f"}
+    },
+    {
+      "id": "back-post-l",
+      "type": "box",
+      "position": [-1.1, 1.503, -9.84],
+      "size": [0.14, 1.6, 0.03],
+      "material": {"color": "#d6584f"}
+    },
+    {
+      "id": "back-post-r",
+      "type": "box",
+      "position": [1.1, 1.503, -9.84],
+      "size": [0.14, 1.6, 0.03],
+      "material": {"color": "#d6584f"}
+    },
+    {
+      "id": "back-shutters-l",
+      "type": "box",
+      "position": [-2.0, 1.553, -9.835],
+      "size": [1.1, 0.9, 0.02],
+      "material": {"color": "#e8433f"}
+    },
+    {
+      "id": "back-window-l",
+      "type": "box",
+      "position": [-2.0, 1.553, -9.82],
+      "size": [0.6, 0.9, 0.02],
+      "material": {"color": "#efe8da"}
+    },
+    {
+      "id": "back-shutters-r",
+      "type": "box",
+      "position": [2.0, 1.553, -9.835],
+      "size": [1.1, 0.9, 0.02],
+      "material": {"color": "#e8433f"}
+    },
+    {
+      "id": "back-window-r",
+      "type": "box",
+      "position": [2.0, 1.553, -9.82],
+      "size": [0.6, 0.9, 0.02],
+      "material": {"color": "#efe8da"}
+    },
+    {
+      "id": "back-shop",
+      "type": "box",
+      "name": "golden shopfront",
+      "position": [0.0, -0.097, -9.83],
+      "size": [2.0, 1.3, 0.02],
+      "material": {"color": "#efc457"}
+    },
+    {
+      "id": "back-front-roof",
+      "type": "box",
+      "name": "light wood eaves",
+      "position": [0.0, 2.403, -9.75],
+      "size": [8.2, 0.2, 0.7],
+      "material": {"color": "#efe3cc"}
+    },
+    {
+      "id": "l-wall",
+      "type": "box",
+      "position": [-1.7, 3.003, -5.2],
+      "size": [0.3, 8.0, 9.6],
+      "material": {"color": "#ffffff"}
+    },
+    {
+      "id": "l-beam-0",
+      "type": "box",
+      "position": [-1.55, 1.903, -5.2],
+      "size": [0.03, 0.15, 9.6],
+      "material": {"color": "#d6584f"}
+    },
+    {
+      "id": "l-beam-1",
+      "type": "box",
+      "position": [-1.55, 4.603, -5.2],
+      "size": [0.03, 0.15, 9.6],
+      "material": {"color": "#d6584f"}
+    },
+    {
+      "id": "l-shutters-0",
+      "type": "box",
+      "position": [-1.54, 2.903, -3.0],
+      "size": [0.02, 1.0, 1.15],
+      "material": {"color": "#e8433f"}
+    },
+    {
+      "id": "l-window-0",
+      "type": "box",
+      "position": [-1.53, 2.903, -3.0],
+      "size": [0.02, 1.0, 0.6],
+      "material": {"color": "#efe8da"}
+    },
+    {
+      "id": "l-shutters-1",
+      "type": "box",
+      "position": [-1.54, 5.603, -5.6],
+      "size": [0.02, 1.0, 1.15],
+      "material": {"color": "#e8433f"}
+    },
+    {
+      "id": "l-window-1",
+      "type": "box",
+      "position": [-1.53, 5.603, -5.6],
+      "size": [0.02, 1.0, 0.6],
+      "material": {"color": "#efe8da"}
+    },
+    {
+      "id": "l-shutters-2",
+      "type": "box",
+      "position": [-1.54, 2.903, -8.2],
+      "size": [0.02, 1.0, 1.15],
+      "material": {"color": "#efc457"}
+    },
+    {
+      "id": "l-window-2",
+      "type": "box",
+      "position": [-1.53, 2.903, -8.2],
+      "size": [0.02, 1.0, 0.6],
+      "material": {"color": "#efe8da"}
+    },
+    {
+      "id": "r-wall",
+      "type": "box",
+      "position": [1.7, 3.003, -5.2],
+      "size": [0.3, 8.0, 9.6],
+      "material": {"color": "#ffffff"}
+    },
+    {
+      "id": "r-beam-0",
+      "type": "box",
+      "position": [1.55, 1.903, -5.2],
+      "size": [0.03, 0.15, 9.6],
+      "material": {"color": "#d6584f"}
+    },
+    {
+      "id": "r-beam-1",
+      "type": "box",
+      "position": [1.55, 4.603, -5.2],
+      "size": [0.03, 0.15, 9.6],
+      "material": {"color": "#d6584f"}
+    },
+    {
+      "id": "r-shutters-0",
+      "type": "box",
+      "position": [1.54, 2.903, -3.0],
+      "size": [0.02, 1.0, 1.15],
+      "material": {"color": "#e8433f"}
+    },
+    {
+      "id": "r-window-0",
+      "type": "box",
+      "position": [1.53, 2.903, -3.0],
+      "size": [0.02, 1.0, 0.6],
+      "material": {"color": "#efe8da"}
+    },
+    {
+      "id": "r-shutters-1",
+      "type": "box",
+      "position": [1.54, 5.603, -5.6],
+      "size": [0.02, 1.0, 1.15],
+      "material": {"color": "#e8433f"}
+    },
+    {
+      "id": "r-window-1",
+      "type": "box",
+      "position": [1.53, 5.603, -5.6],
+      "size": [0.02, 1.0, 0.6],
+      "material": {"color": "#efe8da"}
+    },
+    {
+      "id": "r-shutters-2",
+      "type": "box",
+      "position": [1.54, 2.903, -8.2],
+      "size": [0.02, 1.0, 1.15],
+      "material": {"color": "#efc457"}
+    },
+    {
+      "id": "r-window-2",
+      "type": "box",
+      "position": [1.53, 2.903, -8.2],
+      "size": [0.02, 1.0, 0.6],
+      "material": {"color": "#efe8da"}
+    },
+    {
+      "id": "cable-0",
+      "type": "cylinder",
+      "position": [0.0, 1.973, -3.5],
+      "radius": 0.006,
+      "height": 3.1,
+      "rotation_deg": [0.0, 0.0, 90.0],
+      "material": {"color": "#d9cfbd"}
+    },
+    {
+      "id": "pennant-0-0",
+      "type": "cylinder",
+      "position": [-1.2, 1.834, -3.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#e8433f"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-0-1",
+      "type": "cylinder",
+      "position": [-0.8, 1.806, -3.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#ffffff"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-0-2",
+      "type": "cylinder",
+      "position": [-0.4, 1.789, -3.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#ffffff"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-0-3",
+      "type": "cylinder",
+      "position": [0.0, 1.783, -3.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#fcf3dc"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-0-4",
+      "type": "cylinder",
+      "position": [0.4, 1.789, -3.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#efc457"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-0-5",
+      "type": "cylinder",
+      "position": [0.8, 1.806, -3.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#efc457"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-0-6",
+      "type": "cylinder",
+      "position": [1.2, 1.834, -3.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#ffffff"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "cable-1",
+      "type": "cylinder",
+      "position": [0.0, 2.273, -5.0],
+      "radius": 0.006,
+      "height": 3.1,
+      "rotation_deg": [0.0, 0.0, 90.0],
+      "material": {"color": "#d9cfbd"}
+    },
+    {
+      "id": "pennant-1-0",
+      "type": "cylinder",
+      "position": [-1.2, 2.134, -5.0],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#ffffff"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-1-1",
+      "type": "cylinder",
+      "position": [-0.8, 2.106, -5.0],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#efc457"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-1-2",
+      "type": "cylinder",
+      "position": [-0.4, 2.089, -5.0],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#fcf3dc"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-1-3",
+      "type": "cylinder",
+      "position": [0.0, 2.083, -5.0],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#efc457"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-1-4",
+      "type": "cylinder",
+      "position": [0.4, 2.089, -5.0],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#ffffff"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-1-5",
+      "type": "cylinder",
+      "position": [0.8, 2.106, -5.0],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#ffffff"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-1-6",
+      "type": "cylinder",
+      "position": [1.2, 2.134, -5.0],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#e8433f"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "cable-2",
+      "type": "cylinder",
+      "position": [0.0, 2.573, -6.5],
+      "radius": 0.006,
+      "height": 3.1,
+      "rotation_deg": [0.0, 0.0, 90.0],
+      "material": {"color": "#d9cfbd"}
+    },
+    {
+      "id": "pennant-2-0",
+      "type": "cylinder",
+      "position": [-1.2, 2.434, -6.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#efc457"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-2-1",
+      "type": "cylinder",
+      "position": [-0.8, 2.406, -6.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#fcf3dc"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-2-2",
+      "type": "cylinder",
+      "position": [-0.4, 2.389, -6.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#efc457"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-2-3",
+      "type": "cylinder",
+      "position": [0.0, 2.383, -6.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#ffffff"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-2-4",
+      "type": "cylinder",
+      "position": [0.4, 2.389, -6.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#fcf3dc"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-2-5",
+      "type": "cylinder",
+      "position": [0.8, 2.406, -6.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#e8433f"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "pennant-2-6",
+      "type": "cylinder",
+      "position": [1.2, 2.434, -6.5],
+      "radius": 0.0,
+      "height": 0.24,
+      "segments": 3,
+      "rotation_deg": [0.0, 60.0, 0.0],
+      "material": {"color": "#ffffff"},
+      "radius_top": 0.13
+    },
+    {
+      "id": "geraniums",
+      "type": "gltf",
+      "name": "geranium window box",
+      "position": [1.45, 2.323, -5.6],
+      "src": null,
+      "target_height_m": 0.35,
+      "fallback": [
+        {
+          "id": "geraniums-tray",
+          "type": "box",
+          "position": [0.0, -0.1, 0.0],
+          "size": [0.18, 0.15, 0.9],
+          "material": {"color": "#f4efe6"}
+        },
+        {
+          "id": "geraniums-flowers",
+          "type": "box",
+          "position": [0.0, 0.07, 0.0],
+          "size": [0.2, 0.18, 0.85],
+          "material": {"color": "#e8433f"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "White painted wooden window box full of bright red geraniums and fresh green leaves; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "lantern-wall",
+      "type": "gltf",
+      "name": "wall lantern",
+      "position": [1.42, 1.9, -7.0],
+      "src": null,
+      "target_height_m": 0.5,
+      "fallback": [
+        {
+          "id": "lantern-wall-body",
+          "type": "cylinder",
+          "position": [0.0, 0.0, 0.0],
+          "radius": 0.09,
+          "height": 0.26,
+          "radius_top": 0.11,
+          "material": {"color": "#f5ecd8", "emissive": "#fff0c8", "emissive_intensity": 0.5}
+        },
+        {
+          "id": "lantern-wall-cap",
+          "type": "cylinder",
+          "position": [0.0, 0.18, 0.0],
+          "radius": 0.12,
+          "height": 0.1,
+          "radius_top": 0.02,
+          "material": {"color": "#efe6d2"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Old wall lantern in cream painted wrought iron, frosted glass, scrolled bracket; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "balcony",
+      "type": "gltf",
+      "name": "wooden balcony",
+      "position": [-1.4, 2.103, -7.0],
+      "src": null,
+      "target_height_m": 1.0,
+      "fallback": [
+        {
+          "id": "balcony-guard-body",
+          "type": "box",
+          "position": [0.0, 0.0, 0.0],
+          "size": [0.35, 0.9, 1.6],
+          "material": {"color": "#e8433f"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Basque wooden balcony painted light vermilion red with turned balusters and a white handrail; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    }
+  ],
+  "constraints": {"min_lstar": 35},
+  "notes": [
+    "The pennants cross the extension (above the TV) on three depth layers: parallax.",
+    "Half-timbering in a lightened Basque red (#d6584f, L* 54; #c84446, L* 48, elsewhere) instead of #9b151e (L* 33, too dark for the panel): the beams facing away from the sun still render above L* 38.",
+    "The house at the end of the street is low: the golden sky shows above its eaves, in the centre (caption area).",
+    "Windows with cream net curtains: no dark panes."
+  ]
+}

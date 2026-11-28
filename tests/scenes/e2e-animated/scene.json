@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "id": "e2e-animated",
+  "name": "Animated end-to-end test scene",
+  "brand": "neutral",
+  "description": "The end-to-end test scene with pennants moving high above the panel and a banner moving low on the panel, animated in Python as an 8-frame seamless loop (tests only).",
+  "translations": {
+    "fr": {
+      "name": "Scène de test animée de bout en bout",
+      "description": "La scène de test de bout en bout avec des fanions qui bougent bien au-dessus de la dalle et une banderole qui bouge en bas de la dalle, animée en Python en boucle sans couture de 8 images (tests uniquement)."
+    }
+  },
+  "background": {
+    "type": "gradient",
+    "top": "#a9c8e8",
+    "bottom": "#d8ccb4"
+  },
+  "lights": [],
+  "key_light": {
+    "direction": [
+      -0.5,
+      0.4,
+      0.77
+    ],
+    "color_temperature_k": 5000,
+    "description": "test"
+  },
+  "objects": [
+    {
+      "id": "far-wall",
+      "type": "plane",
+      "position": [
+        0.9,
+        -0.2,
+        -6.0
+      ],
+      "size": [
+        3.0,
+        2.4
+      ],
+      "material": {
+        "color": "#b4a8cc",
+        "lit": false
+      }
+    },
+    {
+      "id": "mid-panel",
+      "type": "plane",
+      "position": [
+        0.45,
+        0.65,
+        -2.5
+      ],
+      "size": [
+        0.9,
+        1.6
+      ],
+      "material": {
+        "color": "#8fb48f",
+        "lit": false
+      }
+    },
+    {
+      "id": "near-panel",
+      "type": "plane",
+      "position": [
+        -0.3,
+        0.35,
+        -1.0
+      ],
+      "size": [
+        0.6,
+        1.5
+      ],
+      "material": {
+        "color": "#d09a74",
+        "lit": false
+      }
+    },
+    {
+      "id": "front-strip",
+      "type": "plane",
+      "position": [
+        0.18,
+        0.5,
+        -0.4
+      ],
+      "size": [
+        0.12,
+        0.7
+      ],
+      "material": {
+        "color": "#e2d27a",
+        "lit": false
+      }
+    },
+    {
+      "id": "striped-wall",
+      "type": "plane",
+      "position": [
+        -0.2,
+        0.47,
+        -0.05
+      ],
+      "size": [
+        0.42,
+        0.6
+      ],
+      "material": {
+        "color": "#ffffff",
+        "lit": false,
+        "texture": "stripes.png",
+        "repeat": [
+          14,
+          1
+        ]
+      }
+    },
+    {
+      "id": "pennant-0",
+      "type": "plane",
+      "position": [
+        -0.36,
+        1.0,
+        -0.6
+      ],
+      "size": [
+        0.11,
+        0.13
+      ],
+      "material": {
+        "color": "#e8a0a0",
+        "lit": false
+      }
+    },
+    {
+      "id": "pennant-1",
+      "type": "plane",
+      "position": [
+        -0.18,
+        1.0,
+        -0.6
+      ],
+      "size": [
+        0.11,
+        0.13
+      ],
+      "material": {
+        "color": "#a0c8e8",
+        "lit": false
+      }
+    },
+    {
+      "id": "pennant-2",
+      "type": "plane",
+      "position": [
+        0.0,
+        1.0,
+        -0.6
+      ],
+      "size": [
+        0.11,
+        0.13
+      ],
+      "material": {
+        "color": "#e8d890",
+        "lit": false
+      }
+    },
+    {
+      "id": "pennant-3",
+      "type": "plane",
+      "position": [
+        0.18000000000000005,
+        1.0,
+        -0.6
+      ],
+      "size": [
+        0.11,
+        0.13
+      ],
+      "material": {
+        "color": "#a8dca8",
+        "lit": false
+      }
+    },
+    {
+      "id": "pennant-4",
+      "type": "plane",
+      "position": [
+        0.36,
+        1.0,
+        -0.6
+      ],
+      "size": [
+        0.11,
+        0.13
+      ],
+      "material": {
+        "color": "#d8a8e0",
+        "lit": false
+      }
+    },
+    {
+      "id": "banner",
+      "type": "plane",
+      "position": [
+        0.1,
+        -0.12,
+        -0.3
+      ],
+      "size": [
+        0.3,
+        0.16
+      ],
+      "material": {
+        "color": "#f0b878",
+        "lit": false
+      }
+    }
+  ],
+  "constraints": {
+    "min_lstar": 35
+  },
+  "notes": [
+    "Rendered by the planar stand-in of Blender in tests/test_end_to_end_animated.py, which moves the pennant-* and banner planes."
+  ],
+  "blender": {
+    "loop_frames": 8,
+    "fps": 25
+  }
+}

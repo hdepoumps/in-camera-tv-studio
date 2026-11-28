@@ -1,0 +1,418 @@
+{
+  "version": 1,
+  "id": "fanfa-sunny-arena",
+  "name": "Sunny arena",
+  "brand": "fanfa",
+  "description": "A bullring seen from the sand: red barrier, sandy ochre tiers rising behind, an arcaded gallery open on a golden sky.",
+  "translations": {
+    "fr": {
+      "name": "Arènes au soleil",
+      "description": "Arènes vues depuis la piste : barrière rouge, gradins ocre sable, galerie à arcades ouvertes sur un ciel doré."
+    }
+  },
+  "palette": {
+    "cream": "#fcf3dc",
+    "gold": "#efc457",
+    "red": "#e8433f",
+    "basque_red_light": "#c84446",
+    "white": "#ffffff",
+    "ochre": "#e8cda0",
+    "light_ochre": "#efdcb8",
+    "sand": "#efdfbc",
+    "barrier_red": "#d9473f",
+    "sky": "#f8e2a8"
+  },
+  "background": {"type": "gradient", "top": "#f5d48a", "bottom": "#fcf0d4"},
+  "lights": [
+    {"type": "hemisphere", "color": "#fff4df", "intensity": 2.0, "ground_color": "#f0dfbf"},
+    {"type": "directional", "color": "#ffe2b8", "intensity": 1.6, "direction": [0.499, -0.499, -0.709]}
+  ],
+  "key_light": {
+    "direction": [-0.499, 0.499, 0.709],
+    "color_temperature_k": 4000,
+    "description": "Low late-afternoon sun from the left: ring light on the left, about 35 degrees."
+  },
+  "objects": [
+    {
+      "id": "ring-sand",
+      "type": "plane",
+      "name": "arena sand",
+      "position": [0.0, -0.997, -5.0],
+      "size": [16.0, 10.0],
+      "rotation_deg": [-90.0, 0.0, 0.0],
+      "material": {"color": "#efdfbc"}
+    },
+    {
+      "id": "barrier-0",
+      "type": "box",
+      "position": [-3.583, -0.422, -3.096],
+      "size": [3.75, 1.15, 0.08],
+      "rotation_deg": [0.0, 16.0, 0.0],
+      "material": {"color": "#d9473f"},
+      "name": "red barrier"
+    },
+    {
+      "id": "barrier-rail-0",
+      "type": "box",
+      "position": [-3.583, 0.188, -3.096],
+      "size": [3.75, 0.07, 0.14],
+      "rotation_deg": [0.0, 16.0, 0.0],
+      "material": {"color": "#efc457"}
+    },
+    {
+      "id": "barrier-1",
+      "type": "box",
+      "position": [0.0, -0.422, -3.6],
+      "size": [3.75, 1.15, 0.08],
+      "rotation_deg": [0.0, 0.0, 0.0],
+      "material": {"color": "#d9473f"}
+    },
+    {
+      "id": "barrier-rail-1",
+      "type": "box",
+      "position": [0.0, 0.188, -3.6],
+      "size": [3.75, 0.07, 0.14],
+      "rotation_deg": [0.0, 0.0, 0.0],
+      "material": {"color": "#efc457"}
+    },
+    {
+      "id": "barrier-2",
+      "type": "box",
+      "position": [3.583, -0.422, -3.096],
+      "size": [3.75, 1.15, 0.08],
+      "rotation_deg": [0.0, -16.0, 0.0],
+      "material": {"color": "#d9473f"}
+    },
+    {
+      "id": "barrier-rail-2",
+      "type": "box",
+      "position": [3.583, 0.188, -3.096],
+      "size": [3.75, 0.07, 0.14],
+      "rotation_deg": [0.0, -16.0, 0.0],
+      "material": {"color": "#efc457"}
+    },
+    {
+      "id": "burladero-l",
+      "type": "box",
+      "position": [-1.25, -0.347, -3.35],
+      "size": [0.9, 1.3, 0.06],
+      "material": {"color": "#d9473f"},
+      "name": "ring shelter"
+    },
+    {
+      "id": "burladero-r",
+      "type": "box",
+      "position": [1.55, -0.347, -3.35],
+      "size": [0.9, 1.3, 0.06],
+      "material": {"color": "#d9473f"}
+    },
+    {
+      "id": "tier-0",
+      "type": "box",
+      "position": [0.0, -0.247, -4.425],
+      "size": [14.0, 1.5, 0.85],
+      "material": {"color": "#e8cda0"},
+      "name": "stands"
+    },
+    {
+      "id": "tier-0-seat",
+      "type": "box",
+      "position": [0.0, 0.483, -4.15],
+      "size": [14.0, 0.04, 0.3],
+      "material": {"color": "#f4e7cc"}
+    },
+    {
+      "id": "tier-1",
+      "type": "box",
+      "position": [0.0, -0.037, -5.275],
+      "size": [14.0, 1.92, 0.85],
+      "material": {"color": "#efdcb8"}
+    },
+    {
+      "id": "tier-1-seat",
+      "type": "box",
+      "position": [0.0, 0.903, -5.0],
+      "size": [14.0, 0.04, 0.3],
+      "material": {"color": "#f4e7cc"}
+    },
+    {
+      "id": "tier-2",
+      "type": "box",
+      "position": [0.0, 0.173, -6.125],
+      "size": [14.0, 2.34, 0.85],
+      "material": {"color": "#e8cda0"}
+    },
+    {
+      "id": "tier-2-seat",
+      "type": "box",
+      "position": [0.0, 1.323, -5.85],
+      "size": [14.0, 0.04, 0.3],
+      "material": {"color": "#f4e7cc"}
+    },
+    {
+      "id": "tier-3",
+      "type": "box",
+      "position": [0.0, 0.383, -6.975],
+      "size": [14.0, 2.76, 0.85],
+      "material": {"color": "#efdcb8"}
+    },
+    {
+      "id": "tier-3-seat",
+      "type": "box",
+      "position": [0.0, 1.743, -6.7],
+      "size": [14.0, 0.04, 0.3],
+      "material": {"color": "#f4e7cc"}
+    },
+    {
+      "id": "tier-4",
+      "type": "box",
+      "position": [0.0, 0.593, -7.825],
+      "size": [14.0, 3.1799999999999997, 0.85],
+      "material": {"color": "#e8cda0"}
+    },
+    {
+      "id": "tier-4-seat",
+      "type": "box",
+      "position": [0.0, 2.163, -7.55],
+      "size": [14.0, 0.04, 0.3],
+      "material": {"color": "#f4e7cc"}
+    },
+    {
+      "id": "tier-5",
+      "type": "box",
+      "position": [0.0, 0.803, -8.675],
+      "size": [14.0, 3.6, 0.85],
+      "material": {"color": "#efdcb8"}
+    },
+    {
+      "id": "tier-5-seat",
+      "type": "box",
+      "position": [0.0, 2.583, -8.4],
+      "size": [14.0, 0.04, 0.3],
+      "material": {"color": "#f4e7cc"}
+    },
+    {
+      "id": "gallery-wall",
+      "type": "box",
+      "position": [0.0, 3.4, -9.2],
+      "size": [14.0, 2.8, 0.3],
+      "material": {"color": "#efdcb8"},
+      "name": "arcaded gallery"
+    },
+    {
+      "id": "arcade-0",
+      "type": "box",
+      "position": [-2.4, 3.05, -9.04],
+      "size": [0.8, 0.9, 0.01],
+      "material": {"color": "#f8e2a8", "lit": false}
+    },
+    {
+      "id": "arcade-0-arc",
+      "type": "cylinder",
+      "position": [-2.4, 3.5, -9.04],
+      "radius": 0.4,
+      "height": 0.01,
+      "rotation_deg": [90.0, 0.0, 0.0],
+      "material": {"color": "#f8e2a8", "lit": false}
+    },
+    {
+      "id": "arcade-1",
+      "type": "box",
+      "position": [-1.2, 3.05, -9.04],
+      "size": [0.8, 0.9, 0.01],
+      "material": {"color": "#f8e2a8", "lit": false}
+    },
+    {
+      "id": "arcade-1-arc",
+      "type": "cylinder",
+      "position": [-1.2, 3.5, -9.04],
+      "radius": 0.4,
+      "height": 0.01,
+      "rotation_deg": [90.0, 0.0, 0.0],
+      "material": {"color": "#f8e2a8", "lit": false}
+    },
+    {
+      "id": "arcade-2",
+      "type": "box",
+      "position": [0.0, 3.05, -9.04],
+      "size": [0.8, 0.9, 0.01],
+      "material": {"color": "#f8e2a8", "lit": false}
+    },
+    {
+      "id": "arcade-2-arc",
+      "type": "cylinder",
+      "position": [0.0, 3.5, -9.04],
+      "radius": 0.4,
+      "height": 0.01,
+      "rotation_deg": [90.0, 0.0, 0.0],
+      "material": {"color": "#f8e2a8", "lit": false}
+    },
+    {
+      "id": "arcade-3",
+      "type": "box",
+      "position": [1.2, 3.05, -9.04],
+      "size": [0.8, 0.9, 0.01],
+      "material": {"color": "#f8e2a8", "lit": false}
+    },
+    {
+      "id": "arcade-3-arc",
+      "type": "cylinder",
+      "position": [1.2, 3.5, -9.04],
+      "radius": 0.4,
+      "height": 0.01,
+      "rotation_deg": [90.0, 0.0, 0.0],
+      "material": {"color": "#f8e2a8", "lit": false}
+    },
+    {
+      "id": "arcade-4",
+      "type": "box",
+      "position": [2.4, 3.05, -9.04],
+      "size": [0.8, 0.9, 0.01],
+      "material": {"color": "#f8e2a8", "lit": false}
+    },
+    {
+      "id": "arcade-4-arc",
+      "type": "cylinder",
+      "position": [2.4, 3.5, -9.04],
+      "radius": 0.4,
+      "height": 0.01,
+      "rotation_deg": [90.0, 0.0, 0.0],
+      "material": {"color": "#f8e2a8", "lit": false}
+    },
+    {
+      "id": "gallery-cornice",
+      "type": "box",
+      "position": [0.0, 4.86, -9.15],
+      "size": [14.2, 0.12, 0.5],
+      "material": {"color": "#f4e7cc"}
+    },
+    {
+      "id": "door-cuadrilla",
+      "type": "gltf",
+      "name": "arena door",
+      "position": [-2.3, 0.003, -3.95],
+      "src": null,
+      "target_height_m": 2.0,
+      "fallback": [
+        {
+          "id": "door-leaves",
+          "type": "box",
+          "position": [0.0, 0.0, 0.0],
+          "size": [1.6, 2.0, 0.1],
+          "material": {"color": "#d9473f"}
+        },
+        {
+          "id": "door-surround",
+          "type": "box",
+          "position": [0.0, 0.05, -0.04],
+          "size": [1.9, 2.1, 0.06],
+          "material": {"color": "#ead3ab"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Large double arena door in bright red painted wood, gold studs and hinges, light ochre stone surround; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "flag-left",
+      "type": "gltf",
+      "name": "left flagpole",
+      "position": [-1.45, 2.5, -8.6],
+      "src": null,
+      "target_height_m": 2.2,
+      "fallback": [
+        {
+          "id": "flag-left-mast",
+          "type": "cylinder",
+          "position": [0.0, 0.0, 0.0],
+          "radius": 0.03,
+          "height": 2.2,
+          "material": {"color": "#f7f2ea"}
+        },
+        {
+          "id": "flag-left-fabric",
+          "type": "box",
+          "position": [0.4, 0.55, 0.0],
+          "size": [0.75, 0.45, 0.01],
+          "material": {"color": "#e8433f"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "White flagpole with a red and white festival flag gently waving (no lettering); single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "flag-right",
+      "type": "gltf",
+      "name": "right flagpole",
+      "position": [1.45, 2.5, -8.6],
+      "src": null,
+      "target_height_m": 2.2,
+      "fallback": [
+        {
+          "id": "flag-right-mast",
+          "type": "cylinder",
+          "position": [0.0, 0.0, 0.0],
+          "radius": 0.03,
+          "height": 2.2,
+          "material": {"color": "#f7f2ea"}
+        },
+        {
+          "id": "flag-right-fabric",
+          "type": "box",
+          "position": [-0.4, 0.55, 0.0],
+          "size": [0.75, 0.45, 0.01],
+          "material": {"color": "#e8433f"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "White flagpole with a red and white festival flag gently waving (no lettering); single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "jar",
+      "type": "gltf",
+      "name": "jar of carnations",
+      "position": [-0.88, 0.523, -3.43],
+      "src": null,
+      "target_height_m": 0.45,
+      "fallback": [
+        {
+          "id": "jar-body",
+          "type": "cylinder",
+          "position": [0.0, -0.15, 0.0],
+          "radius": 0.12,
+          "height": 0.3,
+          "radius_top": 0.08,
+          "material": {"color": "#e3a982"}
+        },
+        {
+          "id": "jar-flowers",
+          "type": "sphere",
+          "position": [0.0, 0.07, 0.0],
+          "radius": 0.12,
+          "material": {"color": "#ee6a5f"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Light terracotta jar filled with red and white carnations; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    }
+  ],
+  "constraints": {"min_lstar": 35},
+  "notes": [
+    "Architecture only: no bullfight, no animal, no people.",
+    "The barrier stands 3.6 m behind the panel; its top sits near the horizon (lens height), at chin height behind the presenter. The tiers rise into the extension and the open arcades are flat, baked golden-sky panels.",
+    "Barrier red #d9473f (L* 50): vivid but nowhere near black.",
+    "The seam falls on the tiers (regular, low-contrast horizontal bands).",
+    "The jar of carnations sits on the barrier at the left edge of the frame, well below the seam; the flags rise from the top of the stands into the top corners of the frame."
+  ]
+}

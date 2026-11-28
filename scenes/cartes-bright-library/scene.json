@@ -1,0 +1,537 @@
+{
+  "version": 1,
+  "id": "cartes-bright-library",
+  "name": "Bright library",
+  "brand": "cartes",
+  "description": "Light oak bookcases with lavender and cream bindings around a bright arched window behind the presenter.",
+  "translations": {
+    "fr": {
+      "name": "Bibliothèque claire",
+      "description": "Bibliothèque en chêne clair, reliures lavande et crème, fenêtre en arche lumineuse derrière le présentateur."
+    }
+  },
+  "palette": {
+    "paper": "#efe9dd",
+    "paper_warm": "#f1ebdd",
+    "card": "#ffffff",
+    "violet_mid": "#6d4ba3",
+    "violet_soft": "#9c7fd6",
+    "lavender": "#d9c7ff",
+    "lavender_mid": "#c7b0f7",
+    "greige": "#d8d0c0",
+    "greige_dark": "#c2b8a4",
+    "taupe": "#8c8371",
+    "oak": "#dcc49c",
+    "wall": "#e9e1d2",
+    "window": "#fbf4e4"
+  },
+  "background": {"type": "gradient", "top": "#f3eee6", "bottom": "#efe9dd"},
+  "lights": [
+    {"type": "hemisphere", "color": "#fff5e8", "intensity": 1.8, "ground_color": "#efe3cf"},
+    {"type": "directional", "color": "#ffe9cf", "intensity": 1.4, "direction": [0.499, -0.499, -0.709]}
+  ],
+  "key_light": {
+    "direction": [-0.499, 0.499, 0.709],
+    "color_temperature_k": 4300,
+    "description": "Afternoon light from a window off-frame on the left: ring light on the left, about 35 degrees."
+  },
+  "objects": [
+    {
+      "id": "wall-back",
+      "type": "box",
+      "name": "back wall",
+      "position": [0.0, 0.403, -3.35],
+      "size": [9.0, 2.8, 0.1],
+      "material": {"color": "#e9e1d2"}
+    },
+    {
+      "id": "ceiling",
+      "type": "box",
+      "name": "ceiling",
+      "position": [0.0, 1.753, -1.9],
+      "size": [9.0, 0.1, 3.0],
+      "material": {"color": "#e6dccb", "lit": false}
+    },
+    {
+      "id": "floor",
+      "type": "plane",
+      "name": "light oak parquet",
+      "position": [0.0, -0.997, -1.7],
+      "size": [9.0, 3.4],
+      "rotation_deg": [-90.0, 0.0, 0.0],
+      "material": {"color": "#d6bf98"}
+    },
+    {
+      "id": "cornice",
+      "type": "box",
+      "name": "cornice",
+      "position": [0.0, 1.623, -3.28],
+      "size": [9.0, 0.12, 0.12],
+      "material": {"color": "#f3ede2"}
+    },
+    {
+      "id": "window-frame",
+      "type": "box",
+      "name": "window frame",
+      "position": [0.0, 0.503, -3.28],
+      "size": [0.92, 1.24, 0.04],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "window-frame-arch",
+      "type": "cylinder",
+      "position": [0.0, 1.103, -3.28],
+      "radius": 0.46,
+      "height": 0.04,
+      "rotation_deg": [90.0, 0.0, 0.0],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "window-glass",
+      "type": "box",
+      "name": "bright glazing",
+      "position": [0.0, 0.503, -3.255],
+      "size": [0.8, 1.2, 0.01],
+      "material": {"color": "#fbf4e4", "lit": false}
+    },
+    {
+      "id": "window-glass-arch",
+      "type": "cylinder",
+      "position": [0.0, 1.103, -3.255],
+      "radius": 0.4,
+      "height": 0.01,
+      "rotation_deg": [90.0, 0.0, 0.0],
+      "material": {"color": "#fbf4e4", "lit": false}
+    },
+    {
+      "id": "mullion-vertical",
+      "type": "box",
+      "position": [0.0, 0.803, -3.245],
+      "size": [0.03, 1.4, 0.01],
+      "material": {"color": "#e6d6b8"}
+    },
+    {
+      "id": "mullion-horizontal",
+      "type": "box",
+      "position": [0.0, 0.623, -3.245],
+      "size": [0.8, 0.03, 0.01],
+      "material": {"color": "#e6d6b8"}
+    },
+    {
+      "id": "shelf-l-back",
+      "type": "box",
+      "position": [-1.45, 0.253, -3.27],
+      "size": [1.9, 2.5, 0.02],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "shelf-l-upright-inner",
+      "type": "box",
+      "position": [-0.52, 0.253, -3.12],
+      "size": [0.04, 2.5, 0.32],
+      "material": {"color": "#cfb187"}
+    },
+    {
+      "id": "shelf-l-upright-outer",
+      "type": "box",
+      "position": [-2.38, 0.253, -3.12],
+      "size": [0.04, 2.5, 0.32],
+      "material": {"color": "#cfb187"}
+    },
+    {
+      "id": "shelf-l-cornice",
+      "type": "box",
+      "position": [-1.45, 1.473, -3.11],
+      "size": [1.96, 0.06, 0.36],
+      "material": {"color": "#cfb187"}
+    },
+    {
+      "id": "shelf-l-board-0",
+      "type": "box",
+      "position": [-1.45, -0.952, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-l-0-inner",
+      "type": "box",
+      "position": [-0.78, -0.797, -3.1],
+      "size": [0.48, 0.28, 0.24],
+      "material": {"color": "#c2b8a4"}
+    },
+    {
+      "id": "books-l-0-outer",
+      "type": "box",
+      "position": [-1.7, -0.817, -3.1],
+      "size": [1.3, 0.24, 0.24],
+      "material": {"color": "#d8d0c0"}
+    },
+    {
+      "id": "shelf-l-board-1",
+      "type": "box",
+      "position": [-1.45, -0.562, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-l-1-inner",
+      "type": "box",
+      "position": [-0.78, -0.407, -3.1],
+      "size": [0.48, 0.28, 0.24],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "books-l-1-outer",
+      "type": "box",
+      "position": [-1.7, -0.427, -3.1],
+      "size": [1.3, 0.24, 0.24],
+      "material": {"color": "#f1ebdd"}
+    },
+    {
+      "id": "shelf-l-board-2",
+      "type": "box",
+      "position": [-1.45, -0.162, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-l-2-inner",
+      "type": "box",
+      "position": [-0.78, -0.007, -3.1],
+      "size": [0.48, 0.28, 0.24],
+      "material": {"color": "#f1ebdd"}
+    },
+    {
+      "id": "books-l-2-outer",
+      "type": "box",
+      "position": [-1.7, -0.027, -3.1],
+      "size": [1.3, 0.24, 0.24],
+      "material": {"color": "#c7b0f7"}
+    },
+    {
+      "id": "shelf-l-board-3",
+      "type": "box",
+      "position": [-1.45, 0.238, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-l-3-inner",
+      "type": "box",
+      "position": [-0.78, 0.393, -3.1],
+      "size": [0.48, 0.28, 0.24],
+      "material": {"color": "#c7b0f7"}
+    },
+    {
+      "id": "books-l-3-outer",
+      "type": "box",
+      "position": [-1.7, 0.373, -3.1],
+      "size": [1.3, 0.24, 0.24],
+      "material": {"color": "#d8d0c0"}
+    },
+    {
+      "id": "shelf-l-board-4",
+      "type": "box",
+      "position": [-1.45, 0.638, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-l-4-inner",
+      "type": "box",
+      "position": [-0.78, 0.793, -3.1],
+      "size": [0.48, 0.28, 0.24],
+      "material": {"color": "#e4dafa"}
+    },
+    {
+      "id": "books-l-4-outer",
+      "type": "box",
+      "position": [-1.7, 0.773, -3.1],
+      "size": [1.3, 0.24, 0.24],
+      "material": {"color": "#9c7fd6"}
+    },
+    {
+      "id": "shelf-l-board-5",
+      "type": "box",
+      "position": [-1.45, 1.038, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-l-5-inner",
+      "type": "box",
+      "position": [-0.78, 1.203, -3.1],
+      "size": [0.48, 0.3, 0.24],
+      "material": {"color": "#f1ebdd"}
+    },
+    {
+      "id": "books-l-5-outer",
+      "type": "box",
+      "position": [-1.7, 1.183, -3.1],
+      "size": [1.3, 0.26, 0.24],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "shelf-r-back",
+      "type": "box",
+      "position": [1.45, 0.253, -3.27],
+      "size": [1.9, 2.5, 0.02],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "shelf-r-upright-inner",
+      "type": "box",
+      "position": [0.52, 0.253, -3.12],
+      "size": [0.04, 2.5, 0.32],
+      "material": {"color": "#cfb187"}
+    },
+    {
+      "id": "shelf-r-upright-outer",
+      "type": "box",
+      "position": [2.38, 0.253, -3.12],
+      "size": [0.04, 2.5, 0.32],
+      "material": {"color": "#cfb187"}
+    },
+    {
+      "id": "shelf-r-cornice",
+      "type": "box",
+      "position": [1.45, 1.473, -3.11],
+      "size": [1.96, 0.06, 0.36],
+      "material": {"color": "#cfb187"}
+    },
+    {
+      "id": "shelf-r-board-0",
+      "type": "box",
+      "position": [1.45, -0.952, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-r-0-inner",
+      "type": "box",
+      "position": [0.78, -0.797, -3.1],
+      "size": [0.48, 0.28, 0.24],
+      "material": {"color": "#d8d0c0"}
+    },
+    {
+      "id": "books-r-0-outer",
+      "type": "box",
+      "position": [1.7, -0.817, -3.1],
+      "size": [1.3, 0.24, 0.24],
+      "material": {"color": "#c2b8a4"}
+    },
+    {
+      "id": "shelf-r-board-1",
+      "type": "box",
+      "position": [1.45, -0.562, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-r-1-inner",
+      "type": "box",
+      "position": [0.78, -0.407, -3.1],
+      "size": [0.48, 0.28, 0.24],
+      "material": {"color": "#f1ebdd"}
+    },
+    {
+      "id": "books-r-1-outer",
+      "type": "box",
+      "position": [1.7, -0.427, -3.1],
+      "size": [1.3, 0.24, 0.24],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "shelf-r-board-2",
+      "type": "box",
+      "position": [1.45, -0.162, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-r-2-inner",
+      "type": "box",
+      "position": [0.78, -0.007, -3.1],
+      "size": [0.48, 0.28, 0.24],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "books-r-2-outer",
+      "type": "box",
+      "position": [1.7, -0.027, -3.1],
+      "size": [1.3, 0.24, 0.24],
+      "material": {"color": "#e8e1d3"}
+    },
+    {
+      "id": "shelf-r-board-3",
+      "type": "box",
+      "position": [1.45, 0.238, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-r-3-inner",
+      "type": "box",
+      "position": [0.78, 0.393, -3.1],
+      "size": [0.48, 0.28, 0.24],
+      "material": {"color": "#e8e1d3"}
+    },
+    {
+      "id": "books-r-3-outer",
+      "type": "box",
+      "position": [1.7, 0.373, -3.1],
+      "size": [1.3, 0.24, 0.24],
+      "material": {"color": "#c7b0f7"}
+    },
+    {
+      "id": "shelf-r-board-4",
+      "type": "box",
+      "position": [1.45, 0.638, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-r-4-inner",
+      "type": "box",
+      "position": [0.78, 0.793, -3.1],
+      "size": [0.48, 0.28, 0.24],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "books-r-4-outer",
+      "type": "box",
+      "position": [1.7, 0.773, -3.1],
+      "size": [1.3, 0.24, 0.24],
+      "material": {"color": "#f1ebdd"}
+    },
+    {
+      "id": "shelf-r-board-5",
+      "type": "box",
+      "position": [1.45, 1.038, -3.12],
+      "size": [1.84, 0.03, 0.32],
+      "material": {"color": "#dcc49c"}
+    },
+    {
+      "id": "books-r-5-inner",
+      "type": "box",
+      "position": [0.78, 1.203, -3.1],
+      "size": [0.48, 0.3, 0.24],
+      "material": {"color": "#c7b0f7"}
+    },
+    {
+      "id": "books-r-5-outer",
+      "type": "box",
+      "position": [1.7, 1.183, -3.1],
+      "size": [1.3, 0.26, 0.24],
+      "material": {"color": "#e8e1d3"}
+    },
+    {
+      "id": "ladder",
+      "type": "gltf",
+      "name": "library ladder",
+      "position": [0.8, 0.203, -2.86],
+      "src": null,
+      "target_height_m": 2.4,
+      "fallback": [
+        {
+          "id": "ladder-upright-l",
+          "type": "box",
+          "position": [-0.2, 0.0, 0.0],
+          "size": [0.04, 2.4, 0.04],
+          "rotation_deg": [-8.0, 0.0, 0.0],
+          "material": {"color": "#d7bd92"}
+        },
+        {
+          "id": "ladder-upright-r",
+          "type": "box",
+          "position": [0.2, 0.0, 0.0],
+          "size": [0.04, 2.4, 0.04],
+          "rotation_deg": [-8.0, 0.0, 0.0],
+          "material": {"color": "#d7bd92"}
+        },
+        {
+          "id": "ladder-rungs",
+          "type": "box",
+          "position": [0.0, 0.0, 0.0],
+          "size": [0.4, 1.9, 0.01],
+          "rotation_deg": [-8.0, 0.0, 0.0],
+          "material": {"color": "#e3cfa8", "opacity": 1}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Straight library ladder in light oiled oak, round stiles, twelve rungs, pale brass hooks at the top; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "globe",
+      "type": "gltf",
+      "name": "antique globe",
+      "position": [-0.74, 0.453, -3.09],
+      "src": null,
+      "target_height_m": 0.4,
+      "fallback": [
+        {
+          "id": "globe-sphere",
+          "type": "sphere",
+          "position": [0.0, 0.05, 0.0],
+          "radius": 0.13,
+          "material": {"color": "#ece2cc"}
+        },
+        {
+          "id": "globe-foot",
+          "type": "cylinder",
+          "position": [0.0, -0.14, 0.0],
+          "radius": 0.05,
+          "height": 0.12,
+          "radius_top": 0.03,
+          "material": {"color": "#d7bd92"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Antique desk globe in cream, pale lavender and sand tones (no dark areas), pale brass meridian, turned light oak stand; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "plant",
+      "type": "gltf",
+      "name": "potted plant",
+      "position": [-0.72, -0.447, -2.25],
+      "src": null,
+      "target_height_m": 1.1,
+      "fallback": [
+        {
+          "id": "plant-pot",
+          "type": "cylinder",
+          "position": [0.0, -0.35, 0.0],
+          "radius": 0.17,
+          "height": 0.4,
+          "radius_top": 0.2,
+          "material": {"color": "#efe6d4"}
+        },
+        {
+          "id": "plant-foliage",
+          "type": "sphere",
+          "position": [0.0, 0.2, 0.0],
+          "radius": 0.33,
+          "material": {"color": "#a9b894"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Fiddle-leaf fig house plant with light sage-green leaves in a large matte cream ceramic pot; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    }
+  ],
+  "constraints": {"min_lstar": 35},
+  "notes": [
+    "Centred arched window: the top of the arch falls in the extension, a light and calm area for captions.",
+    "The seam (top edge of the TV) crosses the book blocks between two shelves, away from the board edges.",
+    "The camera sees about 0.4 m of shelving on each side; the rest only shows on the TV (wider field).",
+    "gltf fallbacks are in the slot's local frame."
+  ]
+}

@@ -1,0 +1,188 @@
+# Virtual studio configuration.
+# EVERY hardware value and threshold lives here: nothing is hard-coded elsewhere.
+# This file is currently tuned for the reference rig (Xiaomi TV S Pro Mini LED 75" + DJI Osmo Pocket 4P).
+# Values marked "unverified" are assumptions, replaced by calibration measurements when available.
+# Local overrides: config/local.yaml (same structure, recursive merge, not committed).
+
+hardware:
+  tv:
+    name: "Xiaomi TV S Pro Mini LED 75 (2026)"
+    resolution_px: [3840, 2160]          # width, height of the HDMI output
+    active_area_m: [1.660, 0.934]        # width, height of the lit panel
+    bezel_m: 0.008                       # dark frame around the active area (unverified)
+    active_bottom_height_m: 0.53         # bottom of the active area above the floor (measured at install, else assumption)
+    refresh_hz: 50
+    orientation: landscape
+  camera:
+    name: "DJI Osmo Pocket 4P (3x, UVC webcam mode)"
+    resolution_px: [1080, 1920]          # width, height: portrait stream
+    fps: 25
+    shutter_s: 0.02                      # 1/50
+    focal_mm_equiv: 60.0
+    aperture_equiv: 6.3                  # full-frame equivalent f-number (unverified, per DJI)
+    focal_px_estimate: 3200.0            # at 1080x1920; replaced by ChArUco calibration
+    stream_rotation_deg: 0               # 0, 90, 180, 270: rotation applied to the received stream to get portrait
+    sensor_diagonal_equiv_mm: 43.27      # full frame
+  probe:
+    name: "Insta360 X5"
+    marker: {dictionary: DICT_6X6_50, id: 0, size_m: 0.05}
+    exclusion_radius_m: 0.12             # area hidden by the probe, excluded from measurements
+    stand_radius_m: 0.02                 # half width of its stand (down to the floor, + margin), excluded too
+
+ui:
+  locale: en                             # en | fr (set fr in config/local.yaml for French on-set instructions)
+
+network:
+  host: "0.0.0.0"
+  port: 8765
+  # Access key (studio/orchestrator/access.py): every API route, WebSocket and stream needs it. The console prints
+  # the page addresses with ?token=...; the key is kept in token_file (data/, not committed) so the TV page and the
+  # relay keep working after a restart. access_token: a fixed key instead. require_token: false only for
+  # development on a closed machine. allowed_origins: other web origins allowed to call the API (Vite dev server).
+  require_token: true
+  access_token: null
+  token_file: data/access_token.txt
+  allowed_origins: ["http://localhost:5173", "http://127.0.0.1:5173"]
+  max_upload_mb: 1024                    # largest bracket upload (8K JPEG / DNG brackets)
+
+capture:
+  source: relay                          # relay | opencv | file (real mode); simulation only with --simulation
+  opencv: {index: 0, backend: dshow}     # dshow | msmf | any ; on the main PC: OBS virtual camera fed by NDI
+  file: {path: null}
+  relay: {jpeg_quality: 95}
+  max_latency_s: 2.0                     # max delay between showing a pattern and seeing it
+  stream_timeout_s: 1.0                  # no frame for this long while calibrating or shooting = stream lost
+  fps_tolerance: 0.02                    # measured frame rate may differ from hardware.camera.fps by this fraction
+
+patterns:
+  geometry_markers: {dictionary: DICT_5X5_250, columns: 6, rows: 4, size_px: 300, margin_px: 120}
+  codes: {dictionary: DICT_4X4_250, size_px: 220, margin_px: 40}   # identification code drawn on each pattern
+  charuco: {dictionary: DICT_5X5_1000, squares_x: 14, squares_y: 8, marker_ratio: 0.72}
+  neutral_background: [0.50, 0.50, 0.50] # pattern background (mid grey, never black: reflections)
+  frames_per_pattern: 8
+  hidden_bottom_fraction: 0.25           # bottom of the screen assumed hidden by the table during calibration
+  settle_time_s: 0.35                    # after the TV acknowledgement, before keeping frames
+
+geometry:
+  max_reprojection_error_px: 2.0
+  min_markers: 4
+  max_seam_edge_offset_px: 1.0           # computed seam vs the lit edge measured on the flat (overscan check)
+
+color:
+  patch_grid: 9                          # 9x9x9 = 729 patches
+  gray_ramp: 33
+  lut_size: 33
+  max_patches_per_page: 243
+  patch_size_px: 120
+  top_band_repeats: 27                   # patches repeated near the top edge (seam)
+  lut_smoothing: 0.002                   # fit regularisation
+  seam_correction_prior: 0.05            # pull of the top-band (seam) correction towards identity
+
+thresholds:
+  delta_e_mean_max: 2.0
+  delta_e_max: 4.0
+  tv_blur_min_px: 2.0                    # minimum optical blur of the panel (anti-moire)
+  tv_blur_target_px: 3.0
+  moire_score_max: 0.15
+  flicker_amplitude_max: 0.008           # relative band amplitude
+  black_lift_max: 0.03                   # tolerated black lift (0..1, camera-encoded)
+  head_margin_px: 40
+  camera_drift_px: 1.5
+  light_drift_delta_e: 2.0
+  seam_sharpness_ratio_max: 1.3          # filmed TV vs plate detail below the seam (either way)
+
+compositing:
+  seam_feather_px: 6                     # blend width between filmed TV and extension
+  seam_inset_px: 6                       # the mask goes this far below the top edge to hide the bezel
+  grain_enabled: true
+  seam_check_band_px: [10, 40]           # rows below the seam compared between the filmed TV and the plate
+
+render:
+  focus: presenter                       # focus is always on the presenter
+  infinite_depth_m: 1000.0               # depth given to the background / sky
+  blur_layers: 12                        # number of layers for depth-of-field blur
+  blur_sigma_per_coc: 0.25               # Gaussian sigma per circle-of-confusion diameter (disc: d/4); measured
+  blur_sigma_per_coc_range: [0.12, 0.6]  # plausible measured values (else the default above is kept)
+  pixel_sigma_px: 0.29                   # photosite integration and demosaicing (camera pixels)
+  tv_guard_sigmas: 3.0                   # TV view rendered with a margin of this many blur sigmas on every side
+
+  blender:
+    executable: blender                # Blender 5.x (5.3.0 tested); set the full path in config/local.yaml
+    device: HIP                          # HIP (AMD) | CPU
+    timeout_s: 7200                    # a Blender process printing nothing for this long is stopped (not a cap on long loops)
+    presets:
+      # timeout_s: inactivity timeout of the preset (overrides timeout_s above)
+      draft: {engine: BLENDER_EEVEE, samples: 32, scale: 1.0, timeout_s: 600}
+      final: {engine: CYCLES, samples: 256, denoise: true, scale: 1.0}
+      preview: {engine: BLENDER_EEVEE, samples: 8, scale: 0.25, timeout_s: 300}
+
+recording:
+  folder: data/recordings
+  codec: libx264
+  crf: 16
+  preset: medium
+  keyframe_interval_s: 2.0               # one fragment per keyframe: at most this much is lost on a crash
+  max_gap_fill_s: 10.0                   # a gap in the stream is filled with the last frame up to this long
+  # Audio is captured on the MAIN PC (plug the microphone receiver there: the relay carries no audio).
+  # offset_s: delay of the picture (camera -> laptop -> network -> main PC), applied to the audio at mux time
+  # (unverified: measure it once with a clap in front of the camera).
+  audio: {enabled: false, device: null, sample_rate_hz: 48000, offset_s: 0.25}
+
+session:
+  warmup_min: 25
+  calibrations_folder: data/calibrations
+  lighting_folder: data/lighting
+
+# Setup Calculator assumptions (heights from the floor, metres).
+setup_assumptions:
+  camera_height_m: 1.15
+  camera_to_presenter_m: 2.0
+  presenter_to_screen_m: 0.35
+  head_top_height_m: 1.37
+  head_margin_m: 0.05
+  table_height_m: 0.75
+  camera_to_table_m: 1.70                # front edge of the table (camera side)
+
+animation:
+  seam_calm_band_px: 60                  # camera pixels on each side of the seam
+  seam_max_motion_px_per_frame: 0.5
+  seam_max_luma_change_per_frame: 0.004   # mean |ΔY| (linear) per frame in the calm band: no cloud shadows or flicker at the seam
+  # Reuse of a Blender render / TV loop for a new calibration. A window render depends on the camera centre only
+  # (a rotation changes nothing; the window must still contain the camera field). Worst displacement of the scene
+  # seen through the window border caused by the centre shift, in TV pixels divided by the camera blur at that
+  # depth (at least 1 px), over depths from 2 cm behind the panel to infinity. The seam does not depend on it (TV
+  # image and plate come from the same window render): only the perspective of the virtual set is off by that much.
+  reuse_max_parallax_px: 1.0
+  # Reuse of a render relit with other measured parameters (key light direction, colour temperature, intensity).
+  relight_reuse_angle_deg: 5.0
+  relight_reuse_cct_k: 150.0
+  relight_reuse_intensity_rel: 0.1
+  sync_search_frames: 3
+  sync_max_offset_share: 0.2             # while shooting: share of frames whose matched loop index is not the predicted one
+  patterns_via_video: false
+  tv_loop_crf: 10
+  backdrops_folder: data/backdrops
+  keep_renders: 3                        # Blender window renders kept per scene (~5 B per window pixel per frame:
+                                         # ~14 GB for 250 draft frames); those used by a prepared backdrop are kept
+
+lighting:
+  # Equirect handedness of the 360 camera export: true = standard panorama (longitude grows towards the viewer's
+  # right, i.e. -X when the image centre faces the camera). Checked on every TV light measurement: the left zones
+  # of the TV must light the head from -X, else the measurement is refused with the value to set.
+  mirror: true
+  tv_zones: [3, 2]                       # columns, rows of the TV light-transport grid
+  tv_zone_level: 0.75                    # encoded level of the white zones
+  # Bracket bursts of the 360 camera (folder mode): a burst is used once it holds aeb_brackets photos (0: as many
+  # as the first burst of the session) whose files stayed unchanged for burst_settle_s, and was taken after the TV
+  # showed the image (EXIF capture time); capture_timeout_s: waiting for one burst.
+  aeb_brackets: 0
+  burst_settle_s: 5.0
+  capture_timeout_s: 900
+  relight_iterations: 3
+  test_thresholds: {direction_deg: 15.0, intensity_ratio: 0.25, cct_k: 400.0}
+
+scenes:
+  folder: scenes
+  min_lstar: 30.0                        # no notable area below L* 30: the panel reflects the room in dark areas
+  max_dark_fraction: 0.01                # at most 1 % of the image below that threshold
+  min_mean_lstar: 50.0

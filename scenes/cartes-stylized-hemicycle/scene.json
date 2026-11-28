@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "id": "cartes-stylized-hemicycle",
+  "name": "Stylized hemicycle",
+  "brand": "cartes",
+  "description": "Light wood tiers on an arc, a lavender central aisle and a cream wall; no people, no seats, no symbols.",
+  "translations": {
+    "fr": {
+      "name": "Hémicycle stylisé",
+      "description": "Gradins en bois clair en arc de cercle, allée centrale lavande, mur crème ; aucune personne, aucun symbole."
+    }
+  },
+  "palette": {
+    "paper": "#efe9dd",
+    "paper_warm": "#f1ebdd",
+    "card": "#ffffff",
+    "violet_mid": "#6d4ba3",
+    "violet_soft": "#9c7fd6",
+    "lavender": "#d9c7ff",
+    "lavender_mid": "#c7b0f7",
+    "greige": "#d8d0c0",
+    "greige_dark": "#c2b8a4",
+    "taupe": "#8c8371",
+    "wood": "#dcc39b",
+    "light_wood": "#e6d3b0",
+    "wall": "#efe6d4"
+  },
+  "background": {"type": "gradient", "top": "#e6dcf5", "bottom": "#efe9dd"},
+  "lights": [
+    {"type": "hemisphere", "color": "#fbf7ff", "intensity": 1.8, "ground_color": "#eee5d3"},
+    {"type": "directional", "color": "#fff3e4", "intensity": 1.4, "direction": [-0.499, -0.499, -0.709]}
+  ],
+  "key_light": {
+    "direction": [0.499, 0.499, 0.709],
+    "color_temperature_k": 4800,
+    "description": "Overhead light from a glass roof, stronger on the right: ring light on the right, about 35 degrees."
+  },
+  "objects": [
+    {
+      "id": "floor",
+      "type": "plane",
+      "name": "floor",
+      "position": [0.0, -0.997, -5.5],
+      "size": [16.0, 11.0],
+      "rotation_deg": [-90.0, 0.0, 0.0],
+      "material": {"color": "#e3d6bf"}
+    },
+    {
+      "id": "tier-0-m24",
+      "type": "box",
+      "position": [-1.139, -0.597, -3.558],
+      "size": [0.624, 0.8, 0.8],
+      "rotation_deg": [0.0, 24.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-0-m12",
+      "type": "box",
+      "position": [-0.582, -0.597, -3.739],
+      "size": [0.624, 0.8, 0.8],
+      "rotation_deg": [0.0, 12.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-0-p0",
+      "type": "box",
+      "position": [0.0, -0.597, -3.8],
+      "size": [0.624, 0.8, 0.8],
+      "rotation_deg": [0.0, 0.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-0-p12",
+      "type": "box",
+      "position": [0.582, -0.597, -3.739],
+      "size": [0.624, 0.8, 0.8],
+      "rotation_deg": [0.0, -12.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-0-p24",
+      "type": "box",
+      "position": [1.139, -0.597, -3.558],
+      "size": [0.624, 0.8, 0.8],
+      "rotation_deg": [0.0, -24.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "aisle-0",
+      "type": "box",
+      "position": [0.0, -0.592, -3.795],
+      "size": [0.5, 0.81, 0.8],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "tier-1-m24",
+      "type": "box",
+      "position": [-1.464, -0.297, -4.289],
+      "size": [0.802, 1.4, 0.8],
+      "rotation_deg": [0.0, 24.0, 0.0],
+      "material": {"color": "#e6d3b0"}
+    },
+    {
+      "id": "tier-1-m12",
+      "type": "box",
+      "position": [-0.748, -0.297, -4.521],
+      "size": [0.802, 1.4, 0.8],
+      "rotation_deg": [0.0, 12.0, 0.0],
+      "material": {"color": "#e6d3b0"}
+    },
+    {
+      "id": "tier-1-p0",
+      "type": "box",
+      "position": [0.0, -0.297, -4.6],
+      "size": [0.802, 1.4, 0.8],
+      "rotation_deg": [0.0, 0.0, 0.0],
+      "material": {"color": "#e6d3b0"}
+    },
+    {
+      "id": "tier-1-p12",
+      "type": "box",
+      "position": [0.748, -0.297, -4.521],
+      "size": [0.802, 1.4, 0.8],
+      "rotation_deg": [0.0, -12.0, 0.0],
+      "material": {"color": "#e6d3b0"}
+    },
+    {
+      "id": "tier-1-p24",
+      "type": "box",
+      "position": [1.464, -0.297, -4.289],
+      "size": [0.802, 1.4, 0.8],
+      "rotation_deg": [0.0, -24.0, 0.0],
+      "material": {"color": "#e6d3b0"}
+    },
+    {
+      "id": "aisle-1",
+      "type": "box",
+      "position": [0.0, -0.292, -4.595],
+      "size": [0.5, 1.41, 0.8],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "tier-2-m24",
+      "type": "box",
+      "position": [-1.79, 0.003, -5.02],
+      "size": [0.98, 2.0, 0.8],
+      "rotation_deg": [0.0, 24.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-2-m12",
+      "type": "box",
+      "position": [-0.915, 0.003, -5.304],
+      "size": [0.98, 2.0, 0.8],
+      "rotation_deg": [0.0, 12.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-2-p0",
+      "type": "box",
+      "position": [0.0, 0.003, -5.4],
+      "size": [0.98, 2.0, 0.8],
+      "rotation_deg": [0.0, 0.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-2-p12",
+      "type": "box",
+      "position": [0.915, 0.003, -5.304],
+      "size": [0.98, 2.0, 0.8],
+      "rotation_deg": [0.0, -12.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-2-p24",
+      "type": "box",
+      "position": [1.79, 0.003, -5.02],
+      "size": [0.98, 2.0, 0.8],
+      "rotation_deg": [0.0, -24.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "aisle-2",
+      "type": "box",
+      "position": [0.0, 0.008, -5.395],
+      "size": [0.5, 2.01, 0.8],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "tier-3-m24",
+      "type": "box",
+      "position": [-2.115, 0.303, -5.75],
+      "size": [1.159, 2.6, 0.8],
+      "rotation_deg": [0.0, 24.0, 0.0],
+      "material": {"color": "#e6d3b0"}
+    },
+    {
+      "id": "tier-3-m12",
+      "type": "box",
+      "position": [-1.081, 0.303, -6.086],
+      "size": [1.159, 2.6, 0.8],
+      "rotation_deg": [0.0, 12.0, 0.0],
+      "material": {"color": "#e6d3b0"}
+    },
+    {
+      "id": "tier-3-p0",
+      "type": "box",
+      "position": [0.0, 0.303, -6.2],
+      "size": [1.159, 2.6, 0.8],
+      "rotation_deg": [0.0, 0.0, 0.0],
+      "material": {"color": "#e6d3b0"}
+    },
+    {
+      "id": "tier-3-p12",
+      "type": "box",
+      "position": [1.081, 0.303, -6.086],
+      "size": [1.159, 2.6, 0.8],
+      "rotation_deg": [0.0, -12.0, 0.0],
+      "material": {"color": "#e6d3b0"}
+    },
+    {
+      "id": "tier-3-p24",
+      "type": "box",
+      "position": [2.115, 0.303, -5.75],
+      "size": [1.159, 2.6, 0.8],
+      "rotation_deg": [0.0, -24.0, 0.0],
+      "material": {"color": "#e6d3b0"}
+    },
+    {
+      "id": "aisle-3",
+      "type": "box",
+      "position": [0.0, 0.308, -6.195],
+      "size": [0.5, 2.61, 0.8],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "tier-4-m24",
+      "type": "box",
+      "position": [-2.44, 0.603, -6.481],
+      "size": [1.337, 3.2, 0.8],
+      "rotation_deg": [0.0, 24.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-4-m12",
+      "type": "box",
+      "position": [-1.247, 0.603, -6.869],
+      "size": [1.337, 3.2, 0.8],
+      "rotation_deg": [0.0, 12.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-4-p0",
+      "type": "box",
+      "position": [0.0, 0.603, -7.0],
+      "size": [1.337, 3.2, 0.8],
+      "rotation_deg": [0.0, 0.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-4-p12",
+      "type": "box",
+      "position": [1.247, 0.603, -6.869],
+      "size": [1.337, 3.2, 0.8],
+      "rotation_deg": [0.0, -12.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "tier-4-p24",
+      "type": "box",
+      "position": [2.44, 0.603, -6.481],
+      "size": [1.337, 3.2, 0.8],
+      "rotation_deg": [0.0, -24.0, 0.0],
+      "material": {"color": "#dcc39b"}
+    },
+    {
+      "id": "aisle-4",
+      "type": "box",
+      "position": [0.0, 0.608, -6.995],
+      "size": [0.5, 3.21, 0.8],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "wall-m24",
+      "type": "box",
+      "position": [-2.603, 2.003, -6.847],
+      "size": [1.426, 6.0, 0.2],
+      "rotation_deg": [0.0, 24.0, 0.0],
+      "material": {"color": "#efe6d4"}
+    },
+    {
+      "id": "wall-m24-frieze",
+      "type": "box",
+      "position": [-2.554, 3.353, -6.737],
+      "size": [1.426, 0.35, 0.04],
+      "rotation_deg": [0.0, 24.0, 0.0],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "wall-m12",
+      "type": "box",
+      "position": [-1.331, 2.003, -7.26],
+      "size": [1.426, 6.0, 0.2],
+      "rotation_deg": [0.0, 12.0, 0.0],
+      "material": {"color": "#efe6d4"}
+    },
+    {
+      "id": "wall-m12-frieze",
+      "type": "box",
+      "position": [-1.306, 3.353, -7.143],
+      "size": [1.426, 0.35, 0.04],
+      "rotation_deg": [0.0, 12.0, 0.0],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "wall-p0",
+      "type": "box",
+      "position": [0.0, 2.003, -7.4],
+      "size": [1.426, 6.0, 0.2],
+      "rotation_deg": [0.0, 0.0, 0.0],
+      "material": {"color": "#efe6d4"}
+    },
+    {
+      "id": "wall-p0-frieze",
+      "type": "box",
+      "position": [0.0, 3.353, -7.28],
+      "size": [1.426, 0.35, 0.04],
+      "rotation_deg": [0.0, 0.0, 0.0],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "wall-p12",
+      "type": "box",
+      "position": [1.331, 2.003, -7.26],
+      "size": [1.426, 6.0, 0.2],
+      "rotation_deg": [0.0, -12.0, 0.0],
+      "material": {"color": "#efe6d4"}
+    },
+    {
+      "id": "wall-p12-frieze",
+      "type": "box",
+      "position": [1.306, 3.353, -7.143],
+      "size": [1.426, 0.35, 0.04],
+      "rotation_deg": [0.0, -12.0, 0.0],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "wall-p24",
+      "type": "box",
+      "position": [2.603, 2.003, -6.847],
+      "size": [1.426, 6.0, 0.2],
+      "rotation_deg": [0.0, -24.0, 0.0],
+      "material": {"color": "#efe6d4"}
+    },
+    {
+      "id": "wall-p24-frieze",
+      "type": "box",
+      "position": [2.554, 3.353, -6.737],
+      "size": [1.426, 0.35, 0.04],
+      "rotation_deg": [0.0, -24.0, 0.0],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "column-m18",
+      "type": "cylinder",
+      "position": [-1.885, 3.603, -6.801],
+      "radius": 0.16,
+      "height": 2.0,
+      "material": {"color": "#f4ede0"}
+    },
+    {
+      "id": "column-m6",
+      "type": "cylinder",
+      "position": [-0.638, 3.603, -7.067],
+      "radius": 0.16,
+      "height": 2.0,
+      "material": {"color": "#f4ede0"}
+    },
+    {
+      "id": "column-p6",
+      "type": "cylinder",
+      "position": [0.638, 3.603, -7.067],
+      "radius": 0.16,
+      "height": 2.0,
+      "material": {"color": "#f4ede0"}
+    },
+    {
+      "id": "column-p18",
+      "type": "cylinder",
+      "position": [1.885, 3.603, -6.801],
+      "radius": 0.16,
+      "height": 2.0,
+      "material": {"color": "#f4ede0"}
+    },
+    {
+      "id": "wing-l",
+      "type": "box",
+      "position": [-4.6, 1.503, -5.0],
+      "size": [0.3, 5.0, 6.0],
+      "material": {"color": "#ece2cf"}
+    },
+    {
+      "id": "wing-r",
+      "type": "box",
+      "position": [4.6, 1.503, -5.0],
+      "size": [0.3, 5.0, 6.0],
+      "material": {"color": "#ece2cf"}
+    },
+    {
+      "id": "clock",
+      "type": "gltf",
+      "name": "wall clock",
+      "position": [-1.05, 2.65, -7.05],
+      "src": null,
+      "target_height_m": 0.7,
+      "rotation_deg": [0.0, 12.0, 0.0],
+      "fallback": [
+        {
+          "id": "clock-dial",
+          "type": "cylinder",
+          "position": [0.0, 0.0, 0.0],
+          "radius": 0.35,
+          "height": 0.06,
+          "rotation_deg": [90.0, 0.0, 0.0],
+          "material": {"color": "#f7f1e4"}
+        },
+        {
+          "id": "clock-rim",
+          "type": "cylinder",
+          "position": [0.0, 0.0, -0.02],
+          "radius": 0.38,
+          "height": 0.04,
+          "rotation_deg": [90.0, 0.0, 0.0],
+          "material": {"color": "#dcc48e"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Large round institutional wall clock, cream dial, thin dark-lavender numerals and hands, pale brass rim; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "lectern",
+      "type": "gltf",
+      "name": "speaker's lectern",
+      "position": [1.1, -0.397, -1.0],
+      "src": null,
+      "target_height_m": 1.2,
+      "rotation_deg": [0.0, -20.0, 0.0],
+      "fallback": [
+        {
+          "id": "lectern-body",
+          "type": "box",
+          "position": [0.0, -0.05, 0.0],
+          "size": [0.6, 1.1, 0.45],
+          "material": {"color": "#dcc39b"}
+        },
+        {
+          "id": "lectern-panel",
+          "type": "box",
+          "position": [0.0, 0.0, 0.23],
+          "size": [0.4, 0.6, 0.01],
+          "material": {"color": "#e4d8f7"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Speaker's lectern in light oak, plain front with a pale lavender panel, no logo or lettering; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    }
+  ],
+  "constraints": {"min_lstar": 35},
+  "notes": [
+    "The hemicycle is suggested by five rows of tiers (12 degree segments): stylized, without seats or people.",
+    "The lavender central aisle continues the presenter's vertical axis; the extension shows the upper tiers, then the wall.",
+    "Neutral: no flag, logo, lettering or party colour.",
+    "The side wings only show on the TV (its field is wider than the camera's).",
+    "The wall clock hangs low on the left of the wall so that it shows at the top of the frame, outside the caption area."
+  ]
+}

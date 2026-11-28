@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "id": "cartes-lavender-studio",
+  "name": "Lavender studio",
+  "brand": "cartes",
+  "description": "Lavender gradient backdrop with large blank cards floating at several depths and a symmetric pair of giant cards.",
+  "translations": {
+    "fr": {
+      "name": "Studio lavande",
+      "description": "Fond dégradé lavande, cartes vierges flottant à plusieurs profondeurs, paire de cartes géantes symétrique."
+    }
+  },
+  "palette": {
+    "paper": "#efe9dd",
+    "paper_warm": "#f1ebdd",
+    "card": "#ffffff",
+    "violet_mid": "#6d4ba3",
+    "violet_soft": "#9c7fd6",
+    "lavender": "#d9c7ff",
+    "lavender_mid": "#c7b0f7",
+    "greige": "#d8d0c0",
+    "greige_dark": "#c2b8a4",
+    "taupe": "#8c8371",
+    "background_bottom": "#ece5f6",
+    "background_top": "#cdbbef"
+  },
+  "background": {"type": "gradient", "top": "#cdbbef", "bottom": "#ece5f6"},
+  "lights": [
+    {"type": "hemisphere", "color": "#fbf8ff", "intensity": 1.8, "ground_color": "#ece6f4"},
+    {"type": "directional", "color": "#fff6ee", "intensity": 1.4, "direction": [0.499, -0.499, -0.709]}
+  ],
+  "key_light": {
+    "direction": [-0.499, 0.499, 0.709],
+    "color_temperature_k": 5000,
+    "description": "Soft studio light, high on the left: ring light on the left, about 35 degrees."
+  },
+  "objects": [
+    {
+      "id": "floor",
+      "type": "plane",
+      "name": "very pale lavender floor",
+      "position": [0.0, -0.997, -15.0],
+      "size": [40.0, 30.0],
+      "rotation_deg": [-90.0, 0.0, 0.0],
+      "material": {"color": "#ece5f4"}
+    },
+    {
+      "id": "card-near-r",
+      "type": "box",
+      "position": [0.48, 1.203, -0.6],
+      "size": [0.42, 0.6, 0.03],
+      "rotation_deg": [2.0, -14.0, 3.0],
+      "material": {"color": "#fdfbff"}
+    },
+    {
+      "id": "card-near-r-header",
+      "type": "box",
+      "position": [0.475, 1.419, -0.581],
+      "size": [0.42, 0.12, 0.005],
+      "rotation_deg": [2.0, -14.0, 3.0],
+      "material": {"color": "#c7b0f7"}
+    },
+    {
+      "id": "card-near-l",
+      "type": "box",
+      "position": [-0.55, -0.047, -0.7],
+      "size": [0.38, 0.54, 0.03],
+      "rotation_deg": [0.0, 16.0, -2.5],
+      "material": {"color": "#fdfbff"}
+    },
+    {
+      "id": "card-near-l-header",
+      "type": "box",
+      "position": [-0.544, 0.147, -0.681],
+      "size": [0.38, 0.108, 0.005],
+      "rotation_deg": [0.0, 16.0, -2.5],
+      "material": {"color": "#d8d0c0"}
+    },
+    {
+      "id": "card-mid-l",
+      "type": "box",
+      "position": [-0.62, 0.853, -1.8],
+      "size": [0.5, 0.7, 0.03],
+      "rotation_deg": [0.0, 12.0, -2.0],
+      "material": {"color": "#fdfbff"}
+    },
+    {
+      "id": "card-mid-l-header",
+      "type": "box",
+      "position": [-0.616, 1.105, -1.78],
+      "size": [0.5, 0.14, 0.005],
+      "rotation_deg": [0.0, 12.0, -2.0],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "card-mid-r",
+      "type": "box",
+      "position": [0.68, 0.053, -2.0],
+      "size": [0.5, 0.7, 0.03],
+      "rotation_deg": [0.0, -10.0, 1.5],
+      "material": {"color": "#fdfbff"}
+    },
+    {
+      "id": "card-mid-r-header",
+      "type": "box",
+      "position": [0.677, 0.305, -1.98],
+      "size": [0.5, 0.14, 0.005],
+      "rotation_deg": [0.0, -10.0, 1.5],
+      "material": {"color": "#d8d0c0"}
+    },
+    {
+      "id": "card-mid-top",
+      "type": "box",
+      "position": [0.25, 1.653, -2.6],
+      "size": [0.45, 0.63, 0.03],
+      "rotation_deg": [3.0, -6.0, -4.0],
+      "material": {"color": "#fdfbff"}
+    },
+    {
+      "id": "card-mid-top-header",
+      "type": "box",
+      "position": [0.248, 1.88, -2.58],
+      "size": [0.45, 0.126, 0.005],
+      "rotation_deg": [3.0, -6.0, -4.0],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "card-giant-left",
+      "type": "box",
+      "position": [-0.85, 1.353, -6.0],
+      "size": [1.1, 1.55, 0.04],
+      "rotation_deg": [0.0, 6.0, 0.0],
+      "material": {"color": "#fdfbff"}
+    },
+    {
+      "id": "card-giant-left-header",
+      "type": "box",
+      "position": [-0.85, 1.853, -5.97],
+      "size": [1.1, 0.3, 0.006],
+      "rotation_deg": [0.0, 6.0, 0.0],
+      "material": {"color": "#c7b0f7"}
+    },
+    {
+      "id": "card-giant-right",
+      "type": "box",
+      "position": [0.85, 1.353, -6.0],
+      "size": [1.1, 1.55, 0.04],
+      "rotation_deg": [0.0, -6.0, 0.0],
+      "material": {"color": "#fdfbff"}
+    },
+    {
+      "id": "card-giant-right-header",
+      "type": "box",
+      "position": [0.85, 1.853, -5.97],
+      "size": [1.1, 0.3, 0.006],
+      "rotation_deg": [0.0, -6.0, 0.0],
+      "material": {"color": "#c7b0f7"}
+    },
+    {
+      "id": "card-far-l",
+      "type": "box",
+      "position": [-2.2, 0.403, -8.0],
+      "size": [1.0, 1.4, 0.03],
+      "rotation_deg": [0.0, 10.0, 0.0],
+      "material": {"color": "#fdfbff"}
+    },
+    {
+      "id": "card-far-l-header",
+      "type": "box",
+      "position": [-2.197, 0.907, -7.98],
+      "size": [1.0, 0.28, 0.005],
+      "rotation_deg": [0.0, 10.0, 0.0],
+      "material": {"color": "#d8d0c0"}
+    },
+    {
+      "id": "card-far-r",
+      "type": "box",
+      "position": [2.4, 2.303, -9.0],
+      "size": [1.0, 1.4, 0.03],
+      "rotation_deg": [0.0, -10.0, 2.5],
+      "material": {"color": "#fdfbff"}
+    },
+    {
+      "id": "card-far-r-header",
+      "type": "box",
+      "position": [2.397, 2.807, -8.98],
+      "size": [1.0, 0.28, 0.005],
+      "rotation_deg": [0.0, -10.0, 2.5],
+      "material": {"color": "#d9c7ff"}
+    },
+    {
+      "id": "magnifier",
+      "type": "gltf",
+      "name": "magnifying glass",
+      "position": [-0.42, 1.05, -1.3],
+      "src": null,
+      "target_height_m": 0.45,
+      "rotation_deg": [0.0, 0.0, 25.0],
+      "fallback": [
+        {
+          "id": "magnifier-lens",
+          "type": "cylinder",
+          "position": [0.0, 0.08, 0.0],
+          "radius": 0.13,
+          "height": 0.02,
+          "rotation_deg": [90.0, 0.0, 0.0],
+          "material": {"color": "#efe8fb"}
+        },
+        {
+          "id": "magnifier-handle",
+          "type": "box",
+          "position": [0.0, -0.15, 0.0],
+          "size": [0.035, 0.22, 0.035],
+          "material": {"color": "#dcc48e"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Large desk magnifying glass, satin pale brass rim and handle, clear lens with a faint lavender tint; single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    },
+    {
+      "id": "scale",
+      "type": "gltf",
+      "name": "balance scale",
+      "position": [0.8, 1.5, -3.2],
+      "src": null,
+      "target_height_m": 0.6,
+      "fallback": [
+        {
+          "id": "scale-plinth",
+          "type": "cylinder",
+          "position": [0.0, -0.27, 0.0],
+          "radius": 0.1,
+          "height": 0.06,
+          "material": {"color": "#f2eee8"}
+        },
+        {
+          "id": "scale-beam",
+          "type": "box",
+          "position": [0.0, 0.2, 0.0],
+          "size": [0.5, 0.02, 0.02],
+          "material": {"color": "#dcc48e"}
+        },
+        {
+          "id": "scale-pan-l",
+          "type": "cylinder",
+          "position": [-0.24, 0.02, 0.0],
+          "radius": 0.08,
+          "height": 0.015,
+          "material": {"color": "#dcc48e"}
+        },
+        {
+          "id": "scale-pan-r",
+          "type": "cylinder",
+          "position": [0.24, 0.02, 0.0],
+          "radius": 0.08,
+          "height": 0.015,
+          "material": {"color": "#dcc48e"}
+        }
+      ],
+      "pixal3d": {
+        "brief": "Two-pan apothecary balance scale in pale brass and white marble, pans perfectly level (a symbol of for and against); single object, whole in the frame, plain neutral grey background, flat even lighting, three-quarter view.",
+        "faces": 150000,
+        "texture": 4096
+      }
+    }
+  ],
+  "constraints": {"min_lstar": 35},
+  "notes": [
+    "Very clean: the gradient background (a function of the ray direction, identical on the TV and in the extension) guarantees continuity across the seam.",
+    "The pair of giant cards is strictly symmetric (same size, same colour, no words): no hierarchy between for and against.",
+    "The centre above the head only shows the gradient: ideal for TikTok captions.",
+    "Near (-0.6 m) and far (-9 m) cards: parallax and depth blur are clearly visible."
+  ]
+}

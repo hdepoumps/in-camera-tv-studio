@@ -1,0 +1,14 @@
+{
+  "Blender was not found ({path}): set render.blender.executable in config/local.yaml.": "Blender est introuvable ({path}) : indique render.blender.executable dans config/local.yaml.",
+  "Blender stopped with an error (exit code {code}): see the log {log}.": "Blender s'est arrêté sur une erreur (code de sortie {code}) : consulte le journal {log}.",
+  "The scene {scene} has no Blender version.": "La scène {scene} n'a pas de version Blender.",
+  "The Blender file of the scene {scene} is missing and the scene has no build script.": "Le fichier Blender de la scène {scene} est absent et la scène n'a pas de script de construction.",
+  "Building the Blender file of the scene {scene} failed: see the log {log}.": "La construction du fichier Blender de la scène {scene} a échoué : consulte le journal {log}.",
+  "Unknown Blender render preset: {preset}.": "Préréglage de rendu Blender inconnu : {preset}.",
+  "Blender did not write frame {index}: see the log {log}.": "Blender n'a pas écrit l'image {index} : consulte le journal {log}.",
+  "Scene not found: {scene}.": "Scène introuvable : {scene}.",
+  "Blender printed nothing for {seconds} s: the Blender process was stopped.": "Blender n'a rien affiché pendant {seconds} s : le processus Blender a été arrêté.",
+  "Blender render cancelled: the Blender process was stopped.": "Rendu Blender annulé : le processus Blender a été arrêté.",
+  "Not enough free disk space for the Blender render: about {need} GB needed in {folder}, {free} GB free. Free some space (old renders are in {renders}).": "Pas assez d'espace disque libre pour le rendu Blender : environ {need} Go nécessaires dans {folder}, {free} Go libres. Libérez de la place (les anciens rendus sont dans {renders}).",
+  "Backdrop preparation cancelled.": "Préparation du décor annulée."
+}
